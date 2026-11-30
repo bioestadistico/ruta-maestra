@@ -1,0 +1,44 @@
+name: Registrar descargas
+
+on:
+  schedule:
+    - cron: '55 * * * *'
+      timezone: America/Lima
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  registrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verificar lectura del tablero
+        run: |
+          python3 - <<'PY'
+          import re
+          from datetime import datetime, timedelta
+          from urllib.request import Request, urlopen
+          from zoneinfo import ZoneInfo
+
+          lima = ZoneInfo("America/Lima")
+          request = Request(
+              "https://ruta48.com/descargas",
+              headers={"Cache-Control": "no-cache", "User-Agent": "Ruta48-Lectura-GitHub-Actions"},
+          )
+          with urlopen(request, timeout=35) as response:
+              if response.geturl() != request.full_url:
+                  raise SystemExit("El tablero redirigió a otra dirección.")
+              page = response.read().decode("utf-8")
+
+          stamp = re.search(r"Última lectura (\d{2}/\d{2}/\d{4} \d{2}:\d{2}) · Lima", page)
+          if not stamp:
+              raise SystemExit("No se encontró la hora de la última lectura.")
+          read_at = datetime.strptime(stamp[1], "%d/%m/%Y %H:%M").replace(tzinfo=lima)
+          age = datetime.now(lima) - read_at
+          if not timedelta(0) <= age < timedelta(minutes=2):
+              raise SystemExit(f"La lectura no se actualizó: {stamp[1]} Lima.")
+          if f'<th scope="row">{read_at.date()}</th>' not in page:
+              raise SystemExit("Falta la fecha de la lectura en el historial.")
+          print(f"Lectura verificada en el historial: {stamp[1]} Lima.")
+          PY
