@@ -54,4 +54,4 @@ jobs:
           gh release create "${{ steps.ver.outputs.tag }}" ruta-maestra.zip \
             --target "$GITHUB_SHA" \
             --title "Ruta Maestra ${{ steps.ver.outputs.tag }}" \
-            --notes "$(git log -1 --pretty=%B)"
+            --notes "$(git log -1 --pretty=%B | sed -E '/^[[:space:]]*Claude-Session[[:space:]]*:/Id; /^[[:space:]]*Co-Authored-By[[:space:]]*:[[:space:]]*(Claude([[:space:]<]|$)|.*<[^>]+@anthropic[.]com>)/Id')"
