@@ -1,4 +1,4 @@
-# Enlaza la carpeta de la skill de Codex de ESTA computadora con GitHub.
+﻿# Enlaza la carpeta de la skill de Codex de ESTA computadora con GitHub.
 # Se ejecuta una sola vez por computadora (PowerShell, sin permisos de administrador):
 #   irm https://raw.githubusercontent.com/bioestadistico/ruta-maestra/main/herramientas/instalar-en-esta-computadora.ps1 | iex
 #
@@ -24,14 +24,14 @@
         }
     }
 
-    if (-not (git config --global user.name))  { git config --global user.name  "José Supo" }
-    if (-not (git config --global user.email)) { git config --global user.email "bioestadistico@users.noreply.github.com" }
 
     New-Item -ItemType Directory -Force -Path $skills | Out-Null
 
     if (Test-Path (Join-Path $dest ".git")) {
         Write-Host "Esta computadora ya está enlazada. Trayendo la última versión..."
         git -C $dest pull --rebase --autostash
+        if ($LASTEXITCODE) { throw "No se pudo actualizar la copia local." }
+        & (Join-Path $dest "herramientas/configurar-commits.ps1") $dest
         return
     }
 
@@ -50,6 +50,8 @@
         if ($backup) { Move-Item $backup $dest }
         return
     }
+
+    & (Join-Path $dest "herramientas/configurar-commits.ps1") $dest
 
     if ($backup) {
         foreach ($extra in @("biblioteca", ".obsidian")) {

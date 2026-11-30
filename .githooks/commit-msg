@@ -1,0 +1,5 @@
+#!/bin/sh
+if grep -Eiq '^[[:space:]]*(Claude-Session[[:space:]]*:|Co-Authored-By[[:space:]]*:[[:space:]]*(Claude([[:space:]<]|$)|.*<[^>]+@anthropic[.]com>))' "$1"; then
+  echo 'Quita la atribución a Claude y el enlace de sesión del mensaje del commit.' >&2
+  exit 1
+fi

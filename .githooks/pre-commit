@@ -1,0 +1,8 @@
+#!/bin/sh
+for variable in GIT_AUTHOR_IDENT GIT_COMMITTER_IDENT; do
+  identity=$(git var "$variable") || exit 1
+  if printf '%s\n' "$identity" | grep -Eiq '^[[:space:]]*Claude([[:space:]<]|$)|<[^>]+@anthropic[.]com>'; then
+    echo 'Usa la identidad Git del autor del repositorio para crear el commit.' >&2
+    exit 1
+  fi
+done

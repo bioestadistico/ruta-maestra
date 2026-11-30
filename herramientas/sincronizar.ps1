@@ -10,6 +10,7 @@ param([string]$Mensaje = "Actualizar la skill")
 $ErrorActionPreference = "Continue"
 $dest = Join-Path $env:USERPROFILE ".codex\skills\ruta-maestra-investigacion-cientifica"
 Set-Location $dest
+& (Join-Path $PSScriptRoot "configurar-commits.ps1") $dest
 $rama = (git rev-parse --abbrev-ref HEAD).Trim()
 Write-Host "Rama actual: $rama"
 
@@ -27,12 +28,17 @@ if ((Test-Path "biblioteca") -and -not (git ls-files biblioteca)) {
 
 git add -A
 git diff --cached --quiet
-if ($LASTEXITCODE -ne 0) { git commit -m $Mensaje | Out-Null; Write-Host "Cambios guardados: $Mensaje" }
+if ($LASTEXITCODE -ne 0) {
+    git commit -m $Mensaje | Out-Null
+    if ($LASTEXITCODE) { throw "Git no pudo crear el commit." }
+    Write-Host "Cambios guardados: $Mensaje"
+}
 
 git fetch origin
 git ls-remote --exit-code --heads origin $rama | Out-Null
 if ($LASTEXITCODE -eq 0) { git pull --rebase --autostash origin $rama }
 git push -u origin $rama
+if ($LASTEXITCODE) { throw "No se pudo publicar en GitHub." }
 
 if ($apartado -and -not (Test-Path "biblioteca")) { Move-Item $apartado "biblioteca" }
 
