@@ -21,7 +21,7 @@ Las estructuras y formatos documentales organizan el contenido científico segú
 3. **Elegir la estructura.** Dar prioridad al destino sobre las alternativas de esta OD. Cuando no exista un formato disponible, proponer el esquema pertinente y aplicar [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md); reutilizar la decisión vigente en la misma tarea.
 4. **Relacionar contenido y secciones.** Identificar qué se traslada, qué falta y qué requiere adaptación. Para reunir el contenido disponible en un proyecto académico, tesis, informe final o artículo, aplicar [Integración del documento](16-integracion-del-documento.md). La integración identifica pendientes sin elaborar contenido ausente; la subsanación corresponde a la referencia 20 dentro de su alcance autorizado.
 5. **Aplicar requisitos.** Ajustar orden, títulos, extensión y presentación dentro del alcance autorizado. Conservar relaciones entre citas, referencias, tablas y figuras. La plantilla de tesis no impone carátula, índice ni numeración a un artículo.
-6. **Verificar citas y referencias.** Consultar portada, créditos editoriales, ficha legal o indicaciones de cita de cada obra. Registrar autoría completa, año, título y subtítulo, edición, editorial, DOI y otros datos disponibles; adaptar su presentación al estilo solicitado.
+6. **Verificar citas y referencias.** Consultar portada, créditos editoriales, ficha legal o instrucciones de cita de cada obra. Registrar los datos según el apartado Cumplimiento del estilo de citas y referencias, incluidos autoría completa, subtítulo, edición y editorial cuando correspondan.
 
    No construir referencias desde el nombre del archivo ni convertir una versión de trabajo en dato editorial, salvo identificación bibliográfica expresa en la obra. Comprobar que la autoría y el año de las citas internas coincidan con la referencia final.
 7. **Identificar faltantes.** Usar [POR COMPLETAR] en campos requeridos sin información y distinguir lo no aplicable. No inventar resultados, autorías, aprobaciones éticas, financiación ni declaraciones. No transformar actividades previstas en ejecutadas por cambiar el formato.
@@ -29,7 +29,9 @@ Las estructuras y formatos documentales organizan el contenido científico segú
 
 ### Cumplimiento del estilo de citas y referencias
 
-Aplicar la norma institucional o editorial indicada; si no existe otra norma establecida, usar APA vigente. Comprobar la edición y las reglas mediante fuentes oficiales o guías académicas identificables, sin tratar decisiones propias de Ruta Maestra como requisitos de APA.
+Para productos nuevos, revisiones de cumplimiento y normalizaciones de estilo, aplicar la norma institucional, editorial o indicada por el investigador. En ausencia de norma, usar APA vigente. Comprobar la edición y las reglas mediante fuentes oficiales o guías académicas identificables. Distinguir las decisiones propias de la Ruta Maestra de los requisitos de APA.
+
+Titular el apartado **Referencias bibliográficas** en pantalla y en archivos, salvo guía institucional, plantilla de destino o instrucción expresa. Omitirlo cuando no haya fuentes, sin dejar un apartado vacío ni anunciar su ausencia. En una integración sin normalización, conservar el sistema y la denominación del destino según [Integración de documentos](od-03-integracion-de-documentos.md).
 
 Verificar cada referencia según su tipo de fuente: artículo científico, libro, página web, documento institucional o norma jurídica. Recuperar metadatos de la obra y su publicación; en normas jurídicas, comprobar jurisdicción, denominación, número, fecha y fuente oficial antes de elegir el formato aplicable.
 
@@ -41,7 +43,7 @@ En APA, presentar los DOI como enlaces https://doi.org/ y las URL de forma visib
 
 Corregir las discrepancias verificables antes de presentar, guardar o exportar el producto. Comprobar sangría, interlineado y presentación de página cuando el formato solicitado los admita, respetando la jerarquía del destino. Si falta información, identificarla y no declarar cumplimiento completo.
 
-**Referencia 18.** Ajustar persona y tiempos a la guía institucional. Comprobar citas, referencias, norma y duplicados, y resolver los metadatos con datos verificables. Gestionar los datos pendientes mediante OD-01, sin inventarlos ni presentar la bibliografía como completa.
+**Referencia 18.** Ajustar la persona y los tiempos verbales a la guía institucional. Aplicar los controles anteriores a las citas y referencias de la discusión, incluidos duplicados y metadatos. Comunicar los datos pendientes mediante OD-01 sin presentar la bibliografía como completa.
 
 ### Aplicación específica de la evaluación integral
 

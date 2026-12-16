@@ -33,11 +33,11 @@ La evaluación y selección de bibliografía determina qué documentos recuperad
 
    No calcules puntos, bonificaciones ni porcentajes. Las categorías son una adaptación operativa aprobada de la Ruta que sustituye el porcentaje del libro; expresan la pertinencia para este estudio, sin medir calidad global ni determinar automáticamente la inclusión o exclusión.
 
-3. **Presenta y recoge la decisión.** Crea o actualiza directamente la matriz mediante [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md), con la estructura de PRODUCTO. Mantén la correspondencia entre documento, pertinencia, aporte y estado de decisión, conservando correcciones y acuerdos vigentes.
+3. **Presenta y recoge la decisión.** Aplica [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) a la matriz definida en PRODUCTO. Mantén la correspondencia entre cada documento, su pertinencia, su aporte y el estado de la decisión, con las correcciones y acuerdos vigentes.
 
    Recomienda la selección con la evidencia comprobada y solicita la decisión del investigador mediante [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). Distingue la recomendación de la selección confirmada; mientras falte decisión expresa conserva Pendiente. Crear la matriz no aprueba el corpus.
 
-   Registra la decisión y su razón sin reabrir acuerdos vigentes ni cambiarla por la posición del documento. Resguarda por fuente la categoría, su fundamento, los localizadores y lo extraído mediante [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md), para reutilizar la evidencia y profundizar solo lo necesario después.
+   Registra la decisión y su razón sin reabrir acuerdos ni inferirla del orden de la matriz. Conserva la evidencia por fuente mediante [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md) para reutilizar lo comprobado y profundizar solo lo necesario en la etapa siguiente.
 
 ## PRODUCTO
 

@@ -9,47 +9,62 @@ La creación de la matriz de datos transforma registros en una estructura de cas
 
 ## INSUMOS
 
-**Productos anteriores.** Recibe los registros reales disponibles en uno o varios insumos y recupera los instrumentos y demás documentos necesarios para interpretarlos. Todos los insumos son de solo lectura: conserva cada fuente original y distingue siempre los datos observados de las operaciones realizadas en copias de trabajo.
+**Registros reales.** Recuperar las fichas de recolección llenas, sus fotografías o digitalizaciones y los archivos CSV, Excel, SPSS u otros formatos legibles proporcionados. Las fuentes pueden contener todos los datos, distintos grupos de casos o mediciones complementarias de las mismas unidades.
 
+**Unidad de estudio y variables.** Identificar en [Población y muestra](11-poblacion-y-muestra.md) qué representa cada caso. Distinguir la unidad de estudio de la unidad de información que aporta los datos. Recuperar del [Cuadro de operacionalización de las variables](08-cuadro-de-variables.md) el orden de las variables, sus indicadores, valores finales, categorías, unidades y tipos.
 
-Usar como insumos principales los registros de datos reales proporcionados. Pueden encontrarse en fichas de recolección llenas, fotografías o digitalizaciones de esas fichas, archivos CSV, Excel, SPSS u otros formatos legibles, así como en uno o varios archivos que deban unirse. Preservar cada original sin sobrescribirlo y trabajar sobre copias.
+**Medición y registro.** Consultar [Instrumentos de medición](12-instrumentos-de-medicion.md) y las fichas disponibles para interpretar las respuestas, las reglas de puntuación y los puntos de corte. Recuperar de [Técnicas de recolección de datos](13-tecnicas-de-recoleccion-de-datos.md) la procedencia de los registros, los momentos de medición y los controles previstos.
 
-Recuperar los instrumentos, fichas de recolección, diccionarios, cuadros de variables y reglas de puntuación disponibles que permitan interpretar nombres, indicadores, categorías, unidades, códigos, rangos y valores derivados. Utilizar solo los documentos existentes y pertinentes; su ausencia no impide revisar la matriz, pero debe registrarse como una limitación de comprobación.
+**Documentación de los datos.** Reunir los diccionarios, las etiquetas, los códigos, los rangos y las reglas de identificación disponibles. Recuperar del [Plan de análisis de datos](14-plan-de-analisis-de-datos.md) las decisiones aprobadas sobre agrupaciones, transformaciones, mediciones repetidas y tratamiento de datos faltantes.
 
-Cuando no exista ningún registro, utilizar los instrumentos y el cuadro de variables disponibles para ofrecer una matriz vacía destinada al llenado manual. Proponer una simulación únicamente si tampoco resulta viable el llenado manual y el investigador la autoriza expresamente; no presentarla como datos reales ni como resultados del estudio.
+**Alcance de la comprobación.** Revisar los registros aun cuando falte documentación complementaria. Conservar los valores observados y señalar qué campos no pueden interpretarse con certeza. Distinguir entre la ausencia de registros y las respuestas faltantes en casos ya registrados.
 
 ## PROCESAMIENTO
 
-1. **Reconocer los insumos.** Identificar las fichas llenas, fotografías, archivos, formatos, hojas o tablas disponibles; reconocer casos, variables, encabezados, etiquetas, códigos y valores perdidos. Inventariar únicamente los insumos proporcionados, sin exigir los que no existan.
+### Reconocimiento de las fuentes
 
-2. **Preservar la fuente.** Todos los insumos son de solo lectura; no renombrarlos, moverlos, sobrescribirlos ni alterar sus metadatos. Aplicar las reglas de la [gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md) para copias de trabajo y de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) para controles de integridad, conservando cada original.
+1. **Inventariar y proteger las fuentes.** Identificar los insumos según los controles iniciales de [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Proteger los datos personales y conservar la integridad de los originales mediante [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md).
 
-3. **Aplicar el escenario disponible.** Si existe un solo archivo de datos, usarlo como base. Si existen varios, comprobar su estructura y unir los registros o variables según sus identificadores y relaciones verificables. Si existen fichas llenas o fotografías, transcribirlas o contrastarlas con los archivos disponibles. No exigir insumos que no hayan sido proporcionados.
+2. **Reconocer la estructura.** Con registros reales, identificar formatos, hojas, tablas, encabezados, casos y variables. Verificar qué representa cada fila y cómo identificar la misma unidad entre fuentes. Continuar en el paso 4. Si no hay registros, seguir el paso 3.
 
-4. **Aplicar la salida de último recurso.** Si no existe ningún registro real, ofrecer primero una matriz vacía, estructurada para el llenado manual. Solo cuando esa opción no resulte viable, proponer una matriz simulada, solicitar autorización expresa y documentar sus parámetros, semilla y carácter simulado.
+3. **Proceder sin registros.** Ofrecer primero una matriz vacía para llenado manual según el cuadro de variables y los instrumentos disponibles. Solo si el llenado manual es inviable, proponer una simulación y solicitar autorización expresa antes de generarla.
 
-5. **Transcribir y contrastar.** Registrar únicamente respuestas legibles y verificables. Marcar las respuestas ilegibles, ambiguas o incompletas como incidencias pendientes; no inferirlas ni completarlas por suposición. Proteger los datos personales durante el procesamiento.
+   En la plantilla, definir columnas y reglas de registro sin crear casos. Para la simulación autorizada, documentar parámetros y semilla. No usar datos simulados para completar respuestas faltantes ni presentarlos como resultados reales. Continuar en el paso 6.
 
-6. **Crear la matriz.** Consolidar una fila por unidad de estudio y una columna por variable o indicador. Incorporar o comprobar un identificador único y conservar el orden documentado de las variables. Calcular puntajes o categorías derivadas solo cuando existan reglas verificables y mantener su concordancia con los registros originales.
+### Transcripción y unión de registros
 
-7. **Verificar la coherencia.** Comprobar dimensiones, identificadores, duplicados, valores perdidos, tipos, códigos, rangos, categorías, puntuaciones y relaciones lógicas. Corregir en la copia únicamente lo respaldado por los insumos y conservar un registro de los cambios; presentar las demás incidencias para decisión del investigador.
+4. **Transcribir y contrastar.** Si hay 1 archivo de datos, usar su copia como base. Transcribir solo las respuestas legibles y verificables de fichas o fotografías. Si ya están digitadas, cotejarlas sin duplicar casos. Registrar las respuestas ilegibles, ambiguas o incompletas como incidencias, sin inferirlas.
 
-8. **Preparar el diccionario.** Consolidar nombres, etiquetas, definición, tipo, nivel de medición, codificación, unidades, valores perdidos y reglas de derivación que puedan verificarse. Señalar los campos que no puedan documentarse con los insumos disponibles.
+5. **Unir registros cuando corresponda.** Para agregar casos por filas, comprobar que las columnas coincidan en significado, tipo, códigos y unidades. Para agregar variables por columnas, vincular las mismas unidades mediante identificadores verificables. No emparejar casos por el orden de las filas.
 
-9. **Comprobar el producto independiente.** Aplicar las reglas de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) a la exportación, reapertura y comparación de huellas. No entregar si un insumo ha cambiado; registrar la incidencia y conservar la estructura y la procedencia de la matriz.
+   Contrastar los recuentos antes y después de cada unión. Revisar identificadores repetidos, coincidencias múltiples y casos sin correspondencia. Distinguir duplicados de mediciones realizadas en momentos distintos. Dejar pendientes los vínculos que no puedan comprobarse.
+
+### Construcción y comprobación de la matriz
+
+6. **Organizar la matriz.** Disponer 1 fila por unidad de estudio y 1 columna por variable o indicador. Incorporar o verificar el identificador de cada caso y respetar el orden documentado de las variables. Distinguir los momentos de medición sin multiplicar los casos.
+
+7. **Codificar y derivar valores.** Conservar el significado de las categorías aunque se representen con códigos numéricos. Calcular puntuaciones y generar agrupaciones solo con reglas verificables. Documentar cada transformación y conservar las respuestas originales.
+
+8. **Preparar el diccionario.** Documentar por columna el nombre, la etiqueta, la definición, el tipo, el nivel de medición, las unidades, la codificación, los valores perdidos y las reglas de derivación. Identificar los campos cuya descripción no pudo verificarse.
+
+9. **Comprobar la coherencia.** Contrastar la estructura con el diccionario. Si hay datos, verificar identificadores, duplicados, tipos, códigos, rangos, categorías, puntuaciones y relaciones lógicas. Distinguir valores perdidos de ceros válidos. Corregir en la copia solo lo sustentado por las fuentes y registrar cada cambio.
+
+10. **Verificar la entrega.** Aplicar las reglas de formato y numeración de Presentación y entrega de productos. Reabrir el archivo exportado y comprobar dimensiones, datos y diccionario. Volver a verificar las huellas de los insumos. Si alguna cambió, registrar la incidencia y detener la entrega.
 
 ## PRODUCTO
 
-**Uso posterior.** La matriz resultante y su diccionario proporcionan al capítulo de resultados una fuente única, reconstruida desde los insumos disponibles. Conservan la procedencia de los registros, las uniones, correcciones y transformaciones realizadas, así como las incidencias que puedan afectar el análisis.
-
 ### Producto provisional
 
-Presentar la estructura reconocida de la matriz: formato de origen, número de casos y variables, identificadores, codificaciones, valores perdidos, documentos complementarios disponibles e incidencias detectadas. Distinguir los cambios automatizables de aquellos que requieran una decisión del investigador.
+Presentar la estructura reconocida, los formatos de origen, el número de casos y variables, los identificadores, la codificación, los valores perdidos y la documentación disponible. Si se unen fuentes, explicar su relación y señalar casos sin correspondencia. Si no hay registros, mostrar la estructura propuesta.
+
+Separar las correcciones verificables que pueden automatizarse de las incidencias que requieren una decisión del investigador. Identificar el campo afectado, explicar las consecuencias y aplicar la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md).
 
 ### Producto final
 
-El producto final es la **Matriz de datos**, con existencia independiente de uno o varios insumos conforme a la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Incluir `ID` como primera columna: identificador único, sin duplicados ni valores vacíos.
+Entregar la **Matriz de datos** según [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Colocar `ID` en la primera columna, con un identificador único y no vacío por caso. Excluirlo del recuento de variables analíticas.
 
-Conservar a continuación el orden documentado de las variables; el identificador no es una variable analítica. La entrega exige integridad de todos los insumos, comprobada con los controles definidos en la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Si el producto está vacío o fue simulado, identificar expresamente esa condición en la descripción y los metadatos.
+Conservar el diccionario asociado a la matriz. Acompañar la entrega con una síntesis que indique formatos de origen, fuentes, número de casos y variables, uniones, correcciones, transformaciones, incidencias pendientes y limitaciones de comprobación.
 
-Aplicar las reglas de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) para el formato de entrega, la numeración, el nombre del archivo y su verificación. Usar el nombre **Matriz de datos**, sin calificativos, y acompañar la entrega con una síntesis del formato de origen, el número de casos y variables, las fuentes utilizadas, las transformaciones realizadas y las incidencias pendientes.
+Identificar en la descripción y los metadatos si la matriz está vacía o contiene datos simulados. Una plantilla vacía tiene 0 casos y queda disponible para el llenado manual. La simulación autorizada conserva su identificación en los análisis de entrenamiento.
+
+Para el [Capítulo de resultados](17-capitulo-presentacion-resultados.md), conservar la procedencia de los registros, el diccionario y las incidencias que condicionen el análisis. Distinguir los valores observados de los derivados y documentar la regla que vincula cada transformación con su fuente.

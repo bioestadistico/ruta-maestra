@@ -23,7 +23,7 @@ Si resulta necesario retroceder a un producto anterior, una matriz intermedia o 
 
 1. **Simplificar la experiencia visible.** Mostrar únicamente qué se obtuvo, la decisión activa y el siguiente paso. Mantener fuera de la conversación los controles internos, las comprobaciones automatizables, las alternativas descartadas y las explicaciones operativas que no requieran la intervención del investigador.
 
-2. **Presentar la propuesta.** Mostrarla en pantalla con el análisis necesario y separar las decisiones pendientes del contenido destinado al archivo. Aplicar el formato de Análisis para revisión definido en OD-02 cuando la referencia incluya ese apartado fuera del producto final.
+2. **Presentar la propuesta.** Mostrarla en pantalla con el análisis necesario y separar las decisiones pendientes del contenido destinado al archivo. Aplicar el formato de Análisis para revisión definido en OD-02 cuando la referencia incluya ese apartado fuera del producto final. Si la propuesta se guarda directamente en Markdown, presentar las notas de proceso, el estado de revisión y los comentarios de planificación en pantalla, conforme a la regla de contenido del producto de OD-02.
 
 3. **Ordenar las decisiones.** Resolver primero las que condicionan las siguientes y omitir los asuntos ya aprobados. Agrupar únicamente decisiones inseparables, conservando la secuencia necesaria para resolver los pendientes sin reabrir acuerdos.
 
@@ -41,11 +41,11 @@ Si resulta necesario retroceder a un producto anterior, una matriz intermedia o 
 
 6. **Atender ajustes.** Cuando el investigador rechace o modifique una propuesta, aplicar el cambio y comprobar sus consecuencias sobre las decisiones posteriores. Conservar lo que siga siendo válido y presentar solo la siguiente cuestión necesaria.
 
-7. **Comprobar el conjunto.** Al resolver los pendientes, mostrar un resumen breve de las decisiones acordadas y solicitar conformidad para crear el producto. Cuando la decisión sea crear un archivo, usar el encabezado `### Autorización para crear el archivo`, conservando el formato de pregunta y respuesta del paso 4. La conformidad no autoriza todavía su integración en otro documento.
+7. **Comprobar el conjunto.** Al resolver los pendientes, después del último componente y de la bibliografía si corresponde, mostrar un resumen breve de las decisiones acordadas y solicitar conformidad para crear el producto. Cuando la decisión sea crear un archivo, usar el encabezado `### Autorización para crear el archivo`, conservando el formato de pregunta y respuesta del paso 4. No ofrecer exportaciones ni formatos adicionales. La conformidad para crear no autoriza por sí sola la integración.
 
-8. **Crear el producto y ofrecer su integración.** Después de la conformidad, crear y verificar el contenido acordado mediante [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md), excluyendo deliberaciones y alternativas descartadas. Ofrecer la integración, identificar el destino y solicitar **Sí** o **No**.
+8. **Crear el producto y ofrecer su integración.** Crear y verificar el contenido acordado mediante [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Excluir deliberaciones y alternativas descartadas. Si procede integrar y falta autorización, identificar el destino y solicitar **Sí** o **No**.
 
-9. **Integrar con autorización.** Un encargo expreso que incluya integración autoriza ese alcance, como en la referencia 20; fuera del encargo, solicitarla antes de integrar. Integrar únicamente lo autorizado, preservando la versión revisada sin regenerarla desde una propuesta anterior. Aplicar [Integración de documentos](od-03-integracion-de-documentos.md) cuando corresponda y comunicar el resultado según esa operación.
+9. **Integrar con autorización.** Si el investigador solicita integrar archivos identificados o encarga una tarea que ya incluye esa integración, como la referencia 20, ejecutar solo ese alcance sin reconfirmación. Si se revisa por etapas, respetar la decisión del paso 8. Aplicar [Integración de documentos](od-03-integracion-de-documentos.md) a la versión aprobada, sin regenerarla desde una propuesta previa.
 
 ### Aplicación específica de la evaluación integral
 
@@ -55,19 +55,29 @@ Si se entrega un documento para responder una pregunta puntual, extraer solo esa
 
 Después de cada iteración, indicar qué quedó aprobado y ofrecer expresamente el siguiente paso, sin ejecutarlo hasta recibir conformidad. Conservar las decisiones aprobadas, no reabrirlas ni reiterar permisos ya otorgados.
 
+### Actualización y guardado de decisiones
+
+Para un ajuste propuesto en un Markdown existente, ofrecer actualizar el archivo y solicitar aprobación. La aprobación expresa del ajuste autoriza guardarlo en el mismo archivo mediante OD-02, sin volver a preguntar. Registrar una decisión no sustituye su ejecución ni autoriza la integración.
+
+Antes de entregar una corrección, aplicarla al producto e identificar si contiene una regla reutilizable. Para guardar una decisión o preferencia futura, indicar la referencia u OD de destino y solicitar **Sí** o **No**, por voz o mediante clic. Si ya está autorizado, guardar y verificar sin reconfirmar.
+
 ### Aplicaciones de revisión y autorización por producto
 
-Las excepciones de este apartado y las de producción específica en [OD-02](od-02-presentacion-y-entrega-de-productos.md) prevalecen sobre la secuencia general. Distinguir aprobación del contenido, creación del archivo y decisión sobre el corpus; no exigir conformidad adicional donde se autorice producir directamente.
+Las excepciones siguientes prevalecen sobre los pasos 7 y 8. Distinguir aprobación del contenido, creación del archivo y selección del corpus. Aplicar la producción específica de OD-02 sin repetir autorizaciones.
 
-**Referencia 01.** En la referencia 01, mostrar el nivel propuesto en pantalla y solicitar confirmación bajo el encabezado `### Confirmación del nivel investigativo`, conservando el formato de pregunta y respuesta del paso 4. La aprobación expresa del enunciado autoriza crear, verificar y entregar directamente su archivo Markdown mediante OD-02, sin una segunda pregunta de autorización para guardarlo. Conservar la confirmación del nivel como decisión metodológica separada y no incorporarlo al archivo final. Esta excepción se limita a la referencia 01 y prevalece sobre los pasos 7 y 8 y el cierre general del producto provisional. El enunciado es autónomo conforme a OD-03; no ofrecer ni solicitar su integración.
+**Referencia 01.** Mostrar el nivel propuesto en pantalla y solicitar confirmación bajo el encabezado `### Confirmación del nivel investigativo`, conservando el formato de pregunta y respuesta del paso 4. Conservar la confirmación del nivel como decisión metodológica separada.
 
-**Referencia 03.** En búsqueda de literatura, presentar la tanda completa antes de descargar o crear el informe. «Descarga» autoriza recuperar la última tanda sin reconfirmación; «Informe de trazabilidad» autoriza crear directamente el informe Markdown, sin revisión previa de su texto en pantalla.
+La aprobación expresa del enunciado autoriza crear, verificar y entregar directamente su archivo Markdown mediante OD-02, sin una segunda pregunta de autorización para guardarlo. Esta excepción se limita a la referencia 01 y prevalece sobre los pasos 7 y 8 y el cierre general del producto provisional. El enunciado es autónomo conforme a OD-03; no ofrecer ni solicitar su integración.
 
-**Referencia 05.** Aplicar la creación directa y la visualización de [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Conservar el contenido, orden, siete columnas, enlaces y provisionalidad de Selección de antecedentes investigativos; mantener las fuentes en su ubicación mientras la decisión de uso esté pendiente.
+**Referencia 03.** Presentar la tanda completa antes de descargar o crear el informe. Cerrar cada tanda con una sola pregunta, «¿Descargo estos 10 documentos y te busco 10 más?». Si la cantidad cambia, adaptar solo la primera cifra. «Descarga» autoriza recuperar la última tanda sin reconfirmar. La aceptación conjunta autoriza además buscar 10 más. Esperar la decisión en cada tanda.
 
-**Referencia 05.** Registra los instrumentos encontrados y sus versiones sin solicitar su elección durante la selección de antecedentes. Recupera estas opciones en Instrumentos de medición, conservando las decisiones ya aprobadas.
+Con 30 o más documentos distintos efectivamente descargados, ofrecer también el **Informe de búsqueda de la literatura**, sin sustituir la pregunta de la tanda. Puede solicitarse antes. «Informe de trazabilidad» autoriza crearlo directamente en Markdown sin revisión previa en pantalla.
 
-**Referencia 05.** Describe el diseño de cada fuente y conserva las decisiones vigentes del investigador. La selección de antecedentes no exige nuevas aprobaciones de sus características ni genera recálculos.
+**Referencia 04.** Crear directamente la evaluación y selección de la bibliografía en Markdown, sin presentación previa ni confirmación de guardado. Confirmar su ubicación y solicitar la selección del investigador. La creación no aprueba el corpus.
+
+**Referencia 05.** Crear directamente la matriz Markdown sin presentación previa ni confirmación de guardado. Aplicar la visualización de OD-02. La decisión de uso corresponde al investigador. Mantener las fuentes en su ubicación mientras esté pendiente y conservar las decisiones vigentes.
+
+Durante la selección, no solicitar la elección de los instrumentos registrados ni una nueva aprobación del diseño descrito. Recuperar las opciones en Instrumentos de medición y aplicar los criterios de [Selección de antecedentes investigativos](05-seleccion-de-antecedentes-investigativos.md) sin recálculos.
 
 **Referencia 07.** El fundamento teórico se crea directamente como Markdown editable para revisión manual, sin presentar antes su desarrollo en pantalla ni solicitar aprobación adicional para crearlo. Comunicar entrega y pendientes. Después de la conformidad, conservar la versión local ajustada y aprobada; su integración posterior requiere autorización.
 
@@ -75,7 +85,7 @@ Las excepciones de este apartado y las de producción específica en [OD-02](od-
 
 **Referencia 14.** Cerrar la propuesta del plan de análisis con Decisiones aprobadas y Decisiones pendientes para iterar, limitadas a asuntos no resueltos. Presentar decisiones que afecten alcance o interpretación y registrar aprobación antes del cierre.
 
-**Referencia 16.** En [Integración del documento](16-integracion-del-documento.md), acordar el destino y mostrar en pantalla correspondencia, integridad, pendientes, exclusiones, incidencias y correcciones antes de entregar Markdown. Mantener ambos diagnósticos fuera del documento; en correcciones previas al traslado, mostrar solo filas afectadas. Identificar faltantes sin elaborar su contenido.
+**Referencia 16.** Acordar el destino y mostrar fuera del Markdown los dos diagnósticos de [Integración del documento](16-integracion-del-documento.md). Presentar el primero antes del traslado y el segundo antes de la entrega. En las correcciones previas al traslado, mostrar solo las filas afectadas.
 
 **Referencia 18.** En discusión, presentar Precisiones que requieren revisión del investigador después de referencias. Numerar cada precisión y mostrar debajo opciones mutuamente excluyentes, primero la recomendada e identificada como tal; cerrar con decisión pendiente.
 
@@ -85,7 +95,7 @@ Resolver una sola precisión por turno. Mostrar propuesta únicamente en pantall
 
 **Referencia 18.** En las precisiones de revisión, identificar la fuente y el dato bibliográfico pendiente cuando falten metadatos verificables. Conservar las decisiones y los límites de comprobación; no cerrar una bibliografía con metadatos pendientes ni inventar información.
 
-**Referencia 19.** En conclusiones y recomendaciones, mostrar propuesta solo en pantalla y guardar auxiliares en Temporales sin crear entregables en la raíz durante revisión. Mostrar correspondencia con objetivos, resultados y alcance y señalar solo precisiones que requieran revisión.
+**Referencia 19.** Mostrar la propuesta solo en pantalla, con la correspondencia entre objetivos, resultados y alcance. Señalar únicamente las precisiones que requieran revisión. Conservar los auxiliares según OD-05, sin crear entregables en la raíz durante la revisión.
 
 **Referencia 20.** Para completar un documento, presentar Plan para completar el documento científico como lista jerárquica sin tablas, con tres bloques de referencia 20. Numerar acciones en una sola secuencia y usar en negrita Ubicación, Faltante o inconsistencia, Acción, Insumos necesarios y Dependencia para comenzar.
 
@@ -99,7 +109,7 @@ Entregar una propuesta revisada mediante una secuencia breve y trazable de decis
 
 ### Producto acordado
 
-Entregar el archivo verificado con el contenido aprobado y las características de la referencia metodológica aplicable, conforme al paso 8. Mantener identificada su condición de producto creado, cuya integración requiere una autorización independiente.
+Entregar el archivo verificado con el contenido aprobado y las características exigidas por la referencia aplicable. Distinguir su creación de la integración autorizada conforme a los pasos 8 y 9.
 
 ### Integración autorizada
 

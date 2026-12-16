@@ -37,15 +37,13 @@ La búsqueda de la literatura identifica y recupera documentos académicos poten
 
    Completa la tanda según INSUMOS sin repetir documentos registrados para alcanzar el mínimo. Al corregirla, conserva entradas y números y añade lo faltante. Distingue documentos descargados de fuentes solo citadas o localizadas.
 
-6. **Presenta la tanda para revisión.** Muestra completa la tabla definida en PRODUCTO, con numeración acumulada y acceso verificado, antes de descargar. No selecciones el corpus definitivo ni analices hallazgos.
+6. **Presenta la tanda para revisión.** Muestra la tabla completa de PRODUCTO con numeración acumulada y acceso verificado. Aplica [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) para acordar la descarga y la ampliación de la búsqueda. No selecciones el corpus definitivo ni analices hallazgos.
 
-   Al terminar cada tanda, ofrece en una sola pregunta: **«¿Descargo estos 10 documentos y te busco 10 más?»**. Si la tanda tiene otra cantidad, cambia solo el número que se descargaría; conserva la oferta de buscar 10 adicionales.
-
-7. **Recupera únicamente lo autorizado.** «Descarga» autoriza recuperar la última tanda presentada; aprobar expresamente la oferta conjunta añade buscar 10 más. Ejecuta solo lo pedido, sin reconfirmar ni sustituir documentos aprobados. Registra fallos y distingue PDF obtenido de HTML. Ofrecer no autoriza ejecutar: presenta cada nueva tanda, repite la pregunta y espera la decisión antes de ampliarla.
+7. **Recupera la tanda autorizada.** Conserva la identidad de cada documento aprobado. Distingue el PDF recuperado del texto completo disponible solo en HTML. Si falla la recuperación, registra la incidencia y mantén la correspondencia con la tanda presentada.
 
 8. **Registra cada documento y sus incidencias.** Vincula cada registro con identificación, procedencia, enlace, modalidad y estado final de acceso, ubicación si se recuperó e incidencias. Nombra y organiza las fuentes mediante [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
 
-   Con **30 o más documentos distintos efectivamente descargados**, ofrece también el **Informe de búsqueda de la literatura**, sin sustituir la oferta del paso 6. Excluye duplicados, fuentes solo localizadas y descargas fallidas; el informe puede solicitarse antes del umbral.
+   Para ofrecer el informe de búsqueda, aplicar el criterio de documentos distintos efectivamente descargados establecido en Revisión y aprobación de productos. Distinguirlos de las fuentes solo localizadas, las descargas fallidas y los duplicados.
 
 9. **Documenta la búsqueda y su cobertura.** Registra por base o repositorio consultas exactas, criterios, filtros, período, fecha, cobertura y conteos disponibles de resultados y duplicados; no atribuyas exhaustividad a una búsqueda limitada. Crea el informe solo por solicitud o aprobación de su oferta, con este registro, la tabla y los estados de recuperación.
 
@@ -63,7 +61,7 @@ Presenta la tanda completa antes de cualquier descarga. La tabla mantiene numera
 Usa en «Tipo de documento» las denominaciones en español de Zotero según la naturaleza bibliográfica del documento.
 ### Producto principal
 
-El corpus recuperado contiene los PDF auténticos disponibles. Distingue el texto completo accesible únicamente en HTML y sus enlaces, sin representarlo como PDF descargado. Aplicar las reglas de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) para ubicación y entrega.
+El corpus recuperado contiene los PDF auténticos disponibles. Identifica por separado los documentos accesibles solo en HTML y sus enlaces. La ubicación y la entrega se rigen por la operación indicada en el paso 8.
 
 ### Registro de trazabilidad
 

@@ -33,13 +33,13 @@ Evaluar las cinco dimensiones con las evidencias del documento y las condiciones
 | **3** | **Satisfactorio** | Elementos esenciales articulados; mejoras localizadas sin cambiar la decisión metodológica central. |
 | **4** | **Destacado** | Cumplimiento íntegro del descriptor específico, sin brechas pendientes identificadas en la dimensión. |
 
-| Construcción | Dimensión y función | Evaluación |
-| ---: | --- | ---: |
-| **1** | **Planteamiento del estudio:** Razones para presentar y justificar el estudio. | **4** |
-| **2** | **Planteamiento teórico:** Respaldo sustantivo de afirmaciones, inferencias y propuestas. | **3** |
-| **3** | **Correspondencia metodológica:** Articulación de componentes y compatibilidad entre variables, objetivos y análisis. | **1** |
-| **4** | **Control metodológico:** Justificación y limitaciones de la obtención y medición de datos. | **2** |
-| **5** | **Formalización del estudio:** Condiciones institucionales y comunicación académica, incluida la edición de citas y referencias. | **5** |
+| Construcción | Dimensión y función          | Evaluación |
+| -----------: | ---------------------------- | ---------: |
+|        **1** | Planteamiento del estudio    |      **4** |
+|        **2** | Planteamiento teórico        |      **3** |
+|        **3** | Correspondencia metodológica |      **1** |
+|        **4** | Control metodológico         |      **2** |
+|        **5** | Formalización del estudio    |      **5** |
 
 ### 2. Nivel de evaluación
 
@@ -127,6 +127,8 @@ En informes finales, contrastar decisiones ejecutadas y planificadas, con razone
 Puntuar por etapa (bloque 2) sin sumar ni promediar componentes; una carencia esencial en cualquiera impide Satisfactorio.
 
 Examinar acceso, permisos, ética, voluntariedad, anonimato y confidencialidad diferenciados, resguardo, recursos, cronograma, responsabilidades, financiación, conflictos de interés y contingencias; precisión, argumentación, organización y edición mediante [Estructura y formato de documentos](od-04-estructura-y-formato-de-documentos.md).
+
+**Resguardo de los datos.** Valorar las medidas previstas en el proyecto o descritas en el informe según la sensibilidad de la información y el riesgo de identificación. Exigir un protocolo separado solo si la norma aplicable lo requiere. Si una omisión impide alcanzar el nivel Satisfactorio, precisar qué protección o requisito esencial falta y por qué.
 
 **0 (No acreditado).** Sin evidencia institucional ni presentación suficiente. **1 (Deficiente).** Carencias esenciales impiden sostener ejecución o comprender y verificar. **2 (Básico).** Componentes funcionales con vacíos documentales, organizativos, de redacción o norma.
 

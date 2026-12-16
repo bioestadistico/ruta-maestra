@@ -9,58 +9,62 @@ La integración del documento reúne íntegramente el contenido trabajado en una
 
 ## INSUMOS
 
-**Productos anteriores.** Recupera todos los componentes trabajados del estudio, sus versiones locales vigentes y las decisiones del investigador. Conserva lo aprobado y distingue los textos provisionales, los pendientes y la información de ejecución, sin convertir su inclusión en una aprobación nueva.
+**Productos anteriores.** Recuperar las versiones locales vigentes de todos los componentes trabajados y las decisiones del investigador. Distinguir los textos aprobados de los provisionales y los pendientes. La inclusión de un texto en el documento no modifica su estado de aprobación.
 
-**Contenido disponible:** Proyecto integrado o componentes separados, con capítulos, citas, tablas, figuras, fórmulas, referencias y anexos. Registrar el medio que acredita las aprobaciones disponibles; conservar ediciones manuales y señalar las aprobaciones pendientes sin inventarlas ni recuperar versiones descartadas.
+**Contenido disponible.** Identificar el proyecto integrado o los componentes separados, con capítulos, citas, tablas, figuras, fórmulas, referencias y anexos. Conservar las ediciones manuales, registrar la evidencia de cada aprobación y señalar cuáles faltan, sin recuperar versiones descartadas.
 
-**Destino y esquema:** Tipo de documento acordado, proyecto académico, tesis, informe final o artículo científico, y su plantilla, guía, reglamento o esquema aprobado. Recuperar títulos, orden, requisitos y vigencia conocida; si no existe formato, proponer el pertinente mediante la [estructura y formato de documentos](od-04-estructura-y-formato-de-documentos.md).
+**Destino y esquema.** Identificar el proyecto académico, la tesis, el informe final o el artículo científico y su plantilla, guía, reglamento o esquema aprobado. Recuperar títulos, orden, requisitos y vigencia conocida. Si falta el formato, proponerlo mediante [Estructura y formato de documentos](od-04-estructura-y-formato-de-documentos.md).
 
-**Decisiones de integración:** Alcance, correspondencia, ubicación de componentes, exclusiones expresas y ajustes documentales autorizados para el estudio actual. Una solicitud de organizar contenido no autoriza a cambiar su significado, sintetizarlo para una revista ni completar apartados pendientes.
+**Decisiones de integración.** Recuperar el alcance, la correspondencia entre componentes y apartados, las ubicaciones acordadas, las exclusiones expresas y los ajustes autorizados para el estudio. Organizar el contenido no autoriza a sintetizarlo para una revista ni a completar apartados pendientes.
 
-**Correspondencia e información de ejecución:** Diagnósticos o versiones de trabajo previos y evidencia de actividades realizadas, con cambios respecto de lo planificado. Recuperar las decisiones vigentes y conservar el contenido cuya ubicación siga abierta; la existencia de datos no acredita por sí sola el análisis ni la conclusión del estudio.
+**Correspondencia y ejecución.** Consultar los diagnósticos y las versiones de trabajo previas para identificar ubicaciones pendientes. Contrastar la evidencia de actividades realizadas con lo planificado y registrar los cambios. La existencia de datos por sí sola no acredita el análisis ni la conclusión del estudio.
 
 ## PROCESAMIENTO
 
 ### Integración del contenido existente
 
-3. **Trasladar íntegramente.** Aplicar correspondencia aprobada e [Integración de documentos](od-03-integracion-de-documentos.md), conservando fuentes y ediciones manuales, sin resumir, ampliar, reinterpretar ni excluir sin autorización. Resguardar contenido de ubicación abierta en la copia de trabajo mediante [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md).
+1. **Precisar el destino.** Contrastar el esquema acordado con los productos vigentes. Identificar qué contenido corresponde a cada apartado y distinguir los textos aprobados, las propuestas, los faltantes y las exclusiones expresas.
 
-4. **Identificar pendientes.** Conservar títulos y marcar `[POR COMPLETAR]` solo en componentes requeridos sin contenido; registrar datos del investigador y referencia pertinente. No marcar apartados aprobados ya trasladados ni exigir resolver faltantes independientes para organizar lo disponible.
+2. **Establecer la correspondencia.** Presentar el diagnóstico previo al traslado definido en PRODUCTO. Resolver la ubicación de los componentes mediante [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). Resguardar los que sigan sin ubicación en la copia de trabajo según [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md).
 
-   No elaborar contenido sustantivo ausente. Si faltan resultados, discusión, conclusiones o recomendaciones, aplicar sus referencias cuando existan insumos; si ya existen, trasladarlos con su estado autorizado, sin redactarlos de nuevo.
+3. **Trasladar íntegramente.** Aplicar la correspondencia aprobada mediante [Integración de documentos](od-03-integracion-de-documentos.md). Preservar el significado, las ediciones manuales y el estado de cada componente. No resumir, ampliar, reinterpretar ni excluir sin autorización.
 
-   Resumen, abstract, consideraciones éticas, anexos y fundamentos metodológicos ausentes quedan pendientes de su referencia o decisión pertinente. Su subsanación corresponde a [Completar documento científico](20-completar-documento-cientifico.md); organizar lo disponible no autoriza completarlos ni aprobarlos.
+4. **Identificar pendientes.** Conservar los títulos y marcar con `[POR COMPLETAR]` solo los componentes requeridos sin contenido. Registrar los datos que debe aportar el investigador y la referencia pertinente. Continuar con el contenido disponible sin exigir que se resuelvan faltantes independientes.
 
-5. **Aplicar temporalidad.** Conservarla en el proyecto. En informe final y artículo, usar pasado directo en todo Métodos, incluido análisis de datos: «se utilizó», «se empleó», «se aplicó». No introducir «se previó» ni «se planificó» al convertir tiempos; señalar aparte lo pendiente sin afirmar ejecución.
+   Trasladar los resultados, la discusión, las conclusiones y las recomendaciones existentes sin redactarlos de nuevo. Si faltan, remitir su elaboración a las referencias correspondientes cuando se disponga de insumos y autorización.
 
-6. **Aplicar el esquema.** En la introducción del esquema propio de tesis, ubicar objetivos antes de hipótesis y trasladar solo el enunciado de la deducción, sin rótulo «Deducción», fundamento, explicación introductoria ni sistema H₁/H₀. Conservar **Instrumentos de medición** y denominaciones institucionales o editoriales.
+   Registrar como pendientes el resumen, el abstract, las consideraciones éticas, los anexos y los fundamentos metodológicos que falten. Derivar su subsanación a [Completar documento científico](20-completar-documento-cientifico.md) según la referencia o decisión aplicable.
 
-   En Variables de informe final y artículo, omitir el cuadro y conservar íntegra la descripción posterior, con denominaciones y organización; en proyecto, conservar el cuadro. Mantener intacto el producto de origen y registrar la exclusión según el destino acordado.
+5. **Distinguir lo planificado de lo ejecutado.** En el proyecto, conservar los tiempos verbales. En Métodos del informe final y del artículo, incluido el análisis de datos, usar el pasado directo para lo ejecutado («se utilizó», «se empleó», «se aplicó»). Señalar aparte lo pendiente, sin presentarlo como realizado ni introducir «se previó» o «se planificó».
 
-   En Diseño y tipo de estudio, recuperar las cuatro clasificaciones y el nivel de insumos y acuerdos; declarar «El estudio es…», sin «aprobado» ni «conserva». Citar Metodología de la Investigación Científica y añadir su referencia; no copiar otro caso, inventar datos pendientes ni cambiar clasificaciones documentadas.
+6. **Aplicar el esquema.** En la introducción del esquema propio de tesis, situar los objetivos antes de las hipótesis. Trasladar solo el enunciado de la deducción, sin el rótulo «Deducción», fundamento, explicación introductoria ni sistema H₁/H₀. Conservar **Instrumentos de medición** y las denominaciones institucionales o editoriales.
+
+   En Variables, conservar el cuadro en el proyecto. En el informe final y el artículo, registrar su exclusión y mantener íntegra la descripción posterior con sus denominaciones y organización. Conservar intacto el producto de origen.
+
+   En Diseño y tipo de estudio, recuperar de los insumos y acuerdos las cuatro clasificaciones y el nivel investigativo. Escribir «El estudio es…», sin «aprobado» ni «conserva». Citar Metodología de la Investigación Científica e incluir su referencia. No copiar otro caso, inventar datos ni cambiar clasificaciones documentadas.
 
    Explicitar intervención del investigador, control de la medición de la variable de estudio, número de mediciones sobre la variable de estudio y número de variables analíticas. Conservar estas denominaciones del libro, distinguirlas del nivel e identificar información faltante.
 
 ### Comprobación y entrega
 
-7. **Verificar la integración.** Comprobar presencia única o exclusión expresa, integridad y fuentes intactas, con los controles de Integración de documentos, incluidos anexos. Revisar todo Métodos según el paso 5 y corregir ajustes documentales sin cambios sustantivos no autorizados.
+7. **Verificar la integración.** Aplicar los controles de Integración de documentos al contenido trasladado y a los anexos. Comprobar en todo Métodos la temporalidad del paso 5. Corregir los ajustes documentales sin introducir cambios sustantivos no autorizados.
 
-8. **Mostrar diagnósticos y entregar.** Presentar los dos diagnósticos de PRODUCTO antes del Markdown, con destino y decisiones abiertas. Aplicar Revisión y aprobación de productos para revisar y [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) para separar apoyos y contenido académico, producir y entregar; conservar los límites de alcance del producto final.
+8. **Presentar el diagnóstico y entregar.** Mostrar el diagnóstico previo a la entrega según Revisión y aprobación de productos. Entregar el Markdown dentro del alcance autorizado mediante [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
 
 ## PRODUCTO
 
 ### Diagnóstico previo al traslado
 
-Presentar una tabla con **Esquema aprobado**, **Contenido disponible** y **Contenido faltante**, en ese orden. Conservar orden y denominaciones del esquema, con una fila por apartado; identificar el texto existente y marcar `[POR COMPLETAR]` donde falte contenido, sin elaborarlo en esta referencia.
+Presentar una tabla con una fila por apartado, en el orden y con las denominaciones del esquema aprobado. Usar, en este orden, las columnas **Esquema aprobado**, **Contenido disponible** y **Contenido faltante**. Identificar el texto existente y marcar con `[POR COMPLETAR]` el contenido requerido que falte.
 
-En Contenido disponible, indicar origen y estado del texto; en Contenido faltante, solo lo ausente. Distinguir lo no aplicable y las exclusiones expresas de un faltante. Mantener fuera de la tabla ajustes, incidencias e insumos o decisiones pendientes.
+Indicar el origen y el estado del texto en Contenido disponible. Reservar Contenido faltante para lo ausente, distinguiéndolo de lo no aplicable y de las exclusiones expresas. Presentar fuera de la tabla los ajustes, incidencias, insumos y decisiones pendientes.
 
 ### Producto final
 
-El **Documento científico integrado** conserva en Markdown editable la denominación del destino acordado: proyecto académico, tesis, informe final o artículo científico. Reúne íntegramente el contenido disponible autorizado, títulos, tablas, listas, citas, referencias, enlaces y anexos, con `[POR COMPLETAR]` solo donde corresponda.
+El **Documento científico integrado** es el Markdown editable del proyecto académico, tesis, informe final o artículo científico. Conserva la denominación acordada y reúne íntegramente el contenido autorizado, incluidos títulos, tablas, listas, citas, referencias, enlaces y anexos. Mantiene los marcadores de los faltantes del paso 4.
 
-Es la fuente común para continuar las referencias pertinentes y [Completar documento científico](20-completar-documento-cientifico.md), conservando correspondencia aprobada y pendientes sustentados. Su entrega no acredita cierre del estudio, cumplimiento de requisitos institucionales ausentes ni aprobación de contenidos provisionales.
+El archivo vigente sirve de fuente común para las referencias posteriores y para [Completar documento científico](20-completar-documento-cientifico.md). Conserva la correspondencia aprobada y los pendientes sustentados. Su entrega no acredita el cierre del estudio, el cumplimiento de requisitos institucionales ausentes ni la aprobación de textos provisionales.
 
 ### Diagnóstico previo a la entrega
 
-Presentar fuera del documento la correspondencia comprobada, integridad, fuentes conservadas, pendientes, exclusiones expresas e incidencias corregidas, con las decisiones abiertas. Indicar qué contenido queda disponible para continuar y qué depende de referencias posteriores o del investigador.
+Informar fuera del documento la correspondencia verificada, la integridad del contenido, las fuentes conservadas, las exclusiones expresas, las incidencias corregidas y los pendientes. Distinguir lo disponible para continuar de lo que depende de otras referencias o decisiones del investigador.

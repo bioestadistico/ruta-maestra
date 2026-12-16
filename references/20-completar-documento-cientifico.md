@@ -21,6 +21,10 @@ Completar un documento científico consiste en subsanar los segmentos faltantes 
 
 ### Integración inicial y diagnóstico
 
+1. **Verificar el documento integrado.** Identificar el destino y la versión vigente. En el informe final, aplicar la incorporación inicial de los productos aprobados según [Integración de documentos](od-03-integracion-de-documentos.md). Comprobar la presencia única de cada componente incorporado y conservar los faltantes.
+
+2. **Delimitar el diagnóstico.** Recuperar el esquema aplicable al destino y distinguir los apartados requeridos de los no aplicables. Identificar las decisiones y observaciones vigentes que condicionan la revisión del contenido disponible.
+
 3. **Contrastar los insumos.** Revisar documento integrado, esquema, fuentes y acuerdos. Identificar como dependencia pendiente lo que no exista o carezca de aprobación; continuar los componentes independientes sin inventar información ni volver a pedir insumos disponibles.
 
 4. **Detectar y ubicar faltantes.** Examinar el documento completo y justificar cada segmento ausente, incompleto o inconsistente. Precisar ubicación, acción, referencia pertinente, insumos y dependencia; distinguir datos indispensables y campos rellenables, sin inventarlos.
@@ -33,23 +37,21 @@ Completar un documento científico consiste en subsanar los segmentos faltantes 
 | Bloque 2. Contenidos que pueden plantearse | Propuestas nuevas para aprobación, incluidos modelos y formularios con campos personales o de firma rellenables. |
 | Bloque 3. Datos requeridos del investigador | Datos reales que no pueden derivarse ni sustituirse por campos rellenables. |
 
-6. **Acordar el alcance.** Revisar el diagnóstico y obtener aprobación acumulativa mediante [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). La autorización de un bloque incluye los anteriores; completar lo autorizado antes de exportar, sin sustituir datos reales ni dar por resueltas dependencias inexistentes.
+6. **Acordar el alcance.** Revisar el diagnóstico y aplicar la aprobación acumulativa de [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). Completar el alcance autorizado en el Markdown vigente, sin sustituir datos reales ni dar por satisfechas dependencias pendientes.
 
 ### Subsanación y comprobación
 
 7. **Completar en Markdown.** Aplicar cada referencia pertinente dentro del mismo documento vigente, según el plan y los bloques autorizados. En Bloque 3, exigir los datos reales necesarios; si faltan, identificarlos y detener la ejecución hasta recibirlos, sin campos rellenables que los sustituyan ni declarar completo el documento.
 
-8. **Incorporar y verificar.** Integrar cada segmento aprobado mediante Integración de documentos y comprobar correspondencia con los apartados relacionados. Conservar el Markdown vigente como fuente autorizada conforme a [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md), sin versiones paralelas exclusivas de la conversión.
+8. **Incorporar y verificar.** Integrar cada segmento aprobado mediante Integración de documentos y comprobar correspondencia con los apartados relacionados. Actualizar el mismo Markdown conforme a [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md), conservando las ediciones manuales y el alcance autorizado.
 
 9. **Actualizar el plan.** Registrar cada segmento como Completado, Pendiente o Impedido por falta de información, con el impedimento correspondiente; conservar numeración y ubicación única de acciones. Continuar hasta atender todo el alcance autorizado, sin ocultar asuntos abiertos.
-
-10. **Comprobar integridad y conversión.** Contrastar el Markdown con esquema y diagnóstico e informar pendientes; declarar contenido completo solo cuando corresponda. Aplicar Presentación y entrega de productos a la conversión desde la versión verificada, conservando el alcance autorizado.
 
 ## PRODUCTO
 
 ### Documento científico integrado
 
-El **Documento científico integrado** es el archivo vigente de Integración del documento, actualizado con los productos finales aprobados y verificado según el paso 1. Prepara el diagnóstico sin crear otro Markdown ni declarar resueltos los faltantes; su integración no acredita que el documento esté completo.
+El **Documento científico integrado** es la versión vigente, actualizada y verificada en el paso 1. Sirve de base para el diagnóstico sin crear otro Markdown. La incorporación de los productos aprobados no acredita que el documento esté completo.
 
 ### Plan de subsanación
 
@@ -59,6 +61,6 @@ Los bloques del paso 5 definen los subtítulos del plan, cuya presentación regu
 
 ### Documento científico subsanado
 
-El **Documento científico subsanado** se entrega en Word después de completar el alcance autorizado y comprobar pendientes. 
+El **Documento científico subsanado** es el mismo archivo Markdown actualizado y verificado. Entregar su enlace y ubicación. La aprobación o el cierre de la subsanación no activa la exportación a Word. Si el investigador la solicita, aplicar [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
 
 Organizar según Estructura y formato de documentos y conservar respaldos e intermedios mediante Gestión de archivos auxiliares. La entrega corresponde al alcance autorizado; declarar completo el documento solo cuando la revisión integral confirme que no quedan faltantes sustentados ni inconsistencias relevantes.

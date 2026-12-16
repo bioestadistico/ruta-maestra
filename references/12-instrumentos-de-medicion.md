@@ -9,62 +9,66 @@ Los instrumentos de medición son medios que generan el valor final de una varia
 
 ## INSUMOS
 
-**Productos anteriores.** Recupera el cuadro de variables, la población, las técnicas y los procedimientos aprobados; conserva indicadores, categorías, unidades y reglas documentadas al seleccionar, adaptar o describir los instrumentos.
-
 ### Innegociables
 
-**Variable, medición y contexto:** Variable o constructo, indicador y valor final que debe producir el instrumento; unidad de estudio o población y condiciones relevantes de idioma, entorno y aplicación, disponibles en cualquier fuente equivalente.
+**Variable y población.** Recuperar del [Cuadro de operacionalización de las variables](08-cuadro-de-variables.md) la variable, el indicador y los valores finales definidos. Identificar las categorías o unidades que dependen del instrumento. Consultar [Población y muestra](11-poblacion-y-muestra.md) para precisar la unidad de estudio y la población.
 
-**Decisiones y requisitos de ruta:** Uso, adaptación, construcción, formato, aplicación y puntuación acordados. Para usar, alternativa identificable y documentación mínima; para adaptar, original y definición del constructo; para construir, delimitación conceptual suficiente; para extraer datos factuales, fuente, campos y reglas esenciales.
+**Contexto y decisiones previas.** Precisar idioma, entorno y condiciones de aplicación. Conservar los acuerdos sobre uso, adaptación, construcción, formato, aplicación y puntuación. Recuperar las técnicas y los procedimientos solo si ya se definieron.
+
+**Requisitos por variable.** Para usar un instrumento, identificarlo y disponer de su documentación básica. Para adaptarlo, recuperar el original y la definición del constructo. Para construirlo, delimitar el concepto o el fenómeno por explorar. Para extraer datos factuales, identificar la fuente, los campos y las reglas de extracción.
 
 ### Deseables
 
-Sustento teórico; manuales y publicaciones; autor, versión, idioma, población, reactivos, dimensiones, respuestas, puntuación e interpretación; evidencia de propiedades; licencias y restricciones; estudios en contextos semejantes; y recursos de aplicación o registro.
+**Opciones documentadas.** Recuperar de [Selección de antecedentes investigativos](05-seleccion-de-antecedentes-investigativos.md) los instrumentos identificados, sin dar por aprobado su uso. Consultar originales, manuales, publicaciones y estudios en poblaciones semejantes. Reunir la base teórica, las licencias, las restricciones, los materiales y los recursos disponibles.
 
-Las propiedades pertinentes comprenden validez, confiabilidad e invariancia en psicometría; exactitud, precisión, repetibilidad y reproducibilidad en metrología; y completitud, concordancia y trazabilidad en fuentes y registros.
+**Descripción del instrumento.** Buscar en las fuentes el nombre, autor, versión, idioma, población, variable, dimensiones, reactivos, opciones de respuesta, forma de aplicación, puntuación e interpretación. Reunir la evidencia disponible sobre las propiedades de medición de la versión pertinente.
 
 ## PROCESAMIENTO
 
-### Identificación y selección
+### Selección por variable
 
-1. **Reconocer las necesidades.** Comprobar los innegociables y recuperar los deseables disponibles. Solicitar solo el dato cuya ausencia impida decidir o ejecutar y registrar los demás pendientes. Examinar cada variable y distinguir técnica, instrumento, material, recurso y ficha. Determinar si el estudio producirá datos primarios o recuperará datos secundarios, sin improvisar reactivos.
+1. **Identificar el origen del dato.** Determinar por variable si el estudio producirá el valor final o lo extraerá de un registro previo. Comprobar los requisitos de la ruta correspondiente en el proyecto o en fuentes equivalentes. Solicitar solo lo indispensable que falte y registrar los demás pendientes.
 
-2. **Seleccionar la ruta.** Para datos primarios, usar un instrumento existente, adaptarlo o construirlo si no hay alternativa pertinente. Para secundarios, aplicar documentación: reconocer la medición previa, sin atribuirse instrumentos de terceros, y extraer datos factuales con una ficha. Comparar compatibilidad, evidencia, licencia, carga y consecuencias.
+2. **Distinguir las funciones.** La técnica permite obtener el dato, el instrumento produce el valor final, el material facilita la aplicación o el registro y los recursos sostienen la ejecución. Para datos secundarios, seguir el paso 3. Para datos primarios, pasar al 4.
 
-3. **Examinar propiedades y compatibilidad.** Evaluar las propiedades pertinentes indicadas en los insumos. Contrastar puntuación y categorías con el cuadro de variables, sin inventar puntos de corte ni categorías intermedias.
+3. **Planificar la extracción.** Aplicar la técnica de documentación. Reconocer la medición previa cuando conste, sin atribuirse instrumentos de terceros. Definir la ficha de extracción como material de verificación y prever controles de completitud, concordancia y trazabilidad. Continuar en el paso 7.
+
+4. **Seleccionar el instrumento.** Comparar compatibilidad con la variable y la población, evidencia, licencia, carga y consecuencias. Priorizar un instrumento existente. Evaluar su adaptación si requiere ajustes. Construir uno nuevo solo si no hay alternativa pertinente.
+
+   Para magnitudes físicas, identificar el instrumento mecánico o técnico, la unidad y la calibración pertinente. Examinar exactitud, precisión, repetibilidad y reproducibilidad. Para dimensiones lógicas, elegir el instrumento documental según el valor final requerido.
+
+   El cuestionario clasifica, la escala gradúa y el inventario configura perfiles sin jerarquizarlos. Evaluar la validez, la fiabilidad y, cuando corresponda, la invariancia. Seguir los pasos 5 y 6 solo para adaptar o construir un instrumento documental. En los demás casos, pasar al 7.
 
 ### Adaptación o construcción
 
-4. **Delimitar el constructo.** Al adaptar o construir: si está definido, derivar de teoría una matriz de concepto, dimensiones, indicadores, ítems y respuestas; si es parcial, elaborar versión y someterla a jueces por suficiencia, pertinencia, claridad y coherencia; no definido, explorar con entrevistas abiertas, ordenar categorías con expertos y crear ítems preliminares. No anticipar el instrumento.
+5. **Delimitar el constructo.** Al adaptar, verificar si la versión original es apropiada para el idioma, la población y el contexto previstos. Justificar los cambios y precisar qué evidencia requiere la versión adaptada. Para construir, determinar el estado del concepto antes de redactar reactivos.
 
-5. **Diseñar el instrumento.** Al adaptar o construir, definir propósito, dominios, reactivos, formato, respuestas, puntuación y plan de validación. Distinguir cuestionario, escala e inventario según su función. En escalas, precisar la dirección de los ítems; en inventarios, las dimensiones que configuran perfiles sin jerarquizarlos. No imponer cantidades universales.
+   Si el concepto está plenamente definido, derivar de la teoría una matriz de contenidos con concepto, dimensiones, indicadores, ítems y respuestas. Si está parcialmente definido, elaborar una versión inicial a partir de la literatura y someterla a jueces.
 
-6. **Redactar y comprobar los reactivos.** En pruebas de conocimientos, usar preguntas breves y claras, con una alternativa correcta; excluir «todas las anteriores» y «ninguna de las anteriores» y evitar negaciones innecesarias.
+   Si el concepto no está definido, realizar entrevistas abiertas a la población. Organizar las categorías con expertos constructores, formular los ítems preliminares y someterlos a jueces. Cuando intervengan jueces, evaluar suficiencia, pertinencia, coherencia y claridad.
 
-### Descripción y comprobación
+6. **Diseñar y revisar el instrumento.** Precisar propósito, dominios, formato, instrucciones, reactivos, respuestas y puntuación, sin imponer cantidades universales. En las escalas, definir la dirección de los ítems. En los inventarios, precisar las dimensiones de cada perfil.
 
-7. **Redactar el apartado académico.** En estudios que utilicen una ficha para registrar la caracterización y los resultados de los instrumentos, comenzar con un párrafo de prosa sin negritas ni subtítulo o rótulo de ficha. Describir su contenido desde las variables aprobadas, sin presentar este material de registro como instrumento de medición.
+   En pruebas de conocimientos, redactar preguntas breves y claras con 1 alternativa correcta. Excluir «todas las anteriores» y «ninguna de las anteriores» y evitar negaciones innecesarias. Al planificar la validación, prever cómo comprobar la comprensión de ítems, instrucciones y opciones antes de evaluar las propiedades métricas.
 
-   Usar como apertura «Para registrar las características de los participantes, se utilizará una ficha de recolección de datos que contiene…», ajustando el tiempo verbal al documento. Precisar las características y el registro del resultado final de cada instrumento, con sus etiquetas y unidades; no inventar datos ni universalizar las variables del ejemplo.
+### Redacción y comprobación
 
-   Después describir los instrumentos que producen las mediciones. Para datos primarios, documentar según corresponda nombre, variable, autor, versión, idioma, población, reactivos, dimensiones, respuestas, puntuación, interpretación, evidencia y aplicación. La ficha organiza los datos y no sustituye esos instrumentos.
-
-   Para documentación, redactar tres párrafos: **Instrumentos de medición**, indicando que el estudio no los utiliza; **Materiales de verificación**, describiendo la ficha y los controles de extracción; y **Recursos operativos**, precisando las condiciones que sostienen el proceso. No atribuir a la ficha propiedades psicométricas.
-
-8. **Comprobar la entrega.** Revisar la correspondencia entre apartado, instrumento o ficha, cuadro de variables y fuentes. Distinguir evidencia verificada, adaptaciones propuestas y propiedades pendientes. No presentar un instrumento construido o adaptado como validado sin evidencia.
+7. **Redactar y comprobar el apartado.** Contrastar instrumentos, fichas, puntuaciones y categorías con las fuentes y el cuadro de variables. No inventar puntos de corte ni categorías intermedias. Diferenciar los reactivos originales de los propuestos y la evidencia verificada de las propiedades pendientes. No presentar una versión nueva o adaptada como validada sin evidencia.
 
 ## PRODUCTO
 
 ### Producto provisional
 
-La propuesta comprende un análisis previo breve y la redacción, presentados mediante la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). Para datos primarios, recomendar usar, adaptar o construir según las variables y la población, indicando descripción, puntuación, interpretación, evidencia y pendientes.
+Separar el análisis breve con la recomendación y los pendientes del apartado para [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). Describir cada instrumento con los datos y la evidencia disponibles. Si se combinan fuentes, distinguir qué se medirá y qué se extraerá.
 
-**Documentación.** Presentar los tres párrafos establecidos en el paso 7: **Instrumentos de medición**, **Materiales de verificación** y **Recursos operativos**. Mantener el análisis y los pendientes fuera de estos párrafos.
+**Medición propia con ficha.** Abrir en prosa, sin rótulo ni negritas, con «Para registrar las características de los participantes, se utilizará una ficha de recolección de datos que contiene…». Ajustar el tiempo verbal. Precisar variables aprobadas, etiquetas, unidades y valores por registrar. Describir después los instrumentos.
 
-**Cuestionario solicitado.** Ordenar las preguntas por número, enunciado y opciones. En conocimientos, presentar alternativas con letras minúsculas y alineación vertical; mostrar la respuesta correcta solo en la versión con clave. **Escala solicitada.** Usar tabla con **Reactivo** y una columna por categoría. **Inventario solicitado.** Presentar dimensiones e interpretación de perfiles.
+**Solo documentación.** Redactar 3 párrafos. En **Instrumentos de medición**, indicar que el estudio no aplica instrumentos. En **Materiales de verificación**, describir la ficha y los controles de extracción. En **Recursos operativos**, precisar las condiciones de ejecución. No atribuir propiedades psicométricas a la ficha.
+
+**Instrumento solicitado.** En el cuestionario, numerar preguntas con enunciado y opciones. En conocimientos, alinear las alternativas en vertical con letras minúsculas y marcar la correcta solo en la versión con clave. En la escala, usar una tabla con **Reactivo** y 1 columna por categoría. En el inventario, interpretar los perfiles por dimensiones.
 
 ### Producto final
 
-El producto final es **Instrumentos de medición**. Conservar el apartado acordado sin análisis ni pendientes; gestionar ajustes y conformidad mediante la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) y producción mediante la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Incorporar el instrumento o la ficha solo cuando forme parte del encargo.
+Entregar **Instrumentos de medición** con el texto aprobado y las **Referencias bibliográficas**, sin análisis, pendientes, comentarios ni alternativas descartadas. Conservar las limitaciones de la evidencia. Aplicar la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
 
-Reunir las fuentes bajo **Referencias bibliográficas** y aplicar las reglas de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) para entregar el `.md` sin comentarios ni alternativas descartadas, conservando las limitaciones de la evidencia.
+Adjuntar el instrumento o la ficha solo por encargo. El apartado orientará las [Técnicas de recolección de datos](13-tecnicas-de-recoleccion-de-datos.md). Las categorías, unidades y reglas de puntuación servirán para la [Creación de la matriz de datos](15-creacion-de-la-matriz-de-datos.md).

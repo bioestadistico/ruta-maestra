@@ -13,9 +13,11 @@ La presentación, creación y exportación transforma contenidos y datos del est
 
 Aplicar esta referencia a documentos y matrices de datos. Las reglas comunes de nombres, numeración, ubicación y verificación se aplican a todos los formatos; las reglas de página, tipografía y procesamiento en Microsoft Word se aplican únicamente a los documentos Word.
 
-Usar Markdown como fuente principal editable de los productos documentales. Elaborar, revisar y corregir allí el contenido; generar Word solo a solicitud expresa para impresión, sin ofrecerlo al completar o aprobar el producto. No mantener Word como fuente paralela ni dejar cambios exclusivos en él.
+Para las referencias 01 a 20, usar Markdown como única fuente maestra de los productos documentales. Elaborar, revisar, corregir, aprobar, integrar y actualizar allí el contenido. Mostrar una propuesta en pantalla, aprobarla o completar el documento científico no activa la exportación a Word.
 
-Esta regla conserva los formatos nativos de matrices, presentaciones y otros productos no documentales. Toda conversión documental utiliza el Markdown vigente y aprobado, sin añadir, resumir ni modificar contenido; si hay cambios solicitados, aplicarlos primero a esa fuente.
+Generar o actualizar Word solo a solicitud expresa del investigador para presentación formal, impresión o entrega. No ofrecerlo al cerrar una referencia. Si el encargo ya incluye esa exportación, ejecutarla sin reconfirmar una vez verificado el Markdown vigente y aprobado.
+
+Conservar los formatos nativos de matrices, presentaciones y otros productos no documentales. Los documentos recibidos como fuentes y los archivos evaluados por la rúbrica independiente mantienen sus formatos y procedimientos propios.
 
 Conservar íntegramente las ediciones manuales del Markdown local vigente, que constituye la fuente autorizada. Antes de modificarlo, regenerarlo, integrarlo o exportarlo, compararlo con la última entrega verificable y advertir las diferencias; el aviso no bloquea la acción solicitada.
 
@@ -27,11 +29,11 @@ Distinguir tres situaciones:
 
 1. **Presentar productos:** mostrar en pantalla la propuesta, el análisis para revisión, los pendientes y las opciones exigidas por la referencia metodológica aplicable, distinguiendo el contenido destinado al producto final de los apoyos de revisión.
 2. **Crear archivos:** elaborar un archivo nuevo a partir del contenido, los insumos y las decisiones metodológicas proporcionados por el investigador.
-3. **Exportar archivos:** convertir al formato de archivo correspondiente la última entrega académica completa que ChatGPT haya mostrado en pantalla dentro de la conversación. Exportar esa entrega tal como fue aprobada o indicada por el investigador; no sustituirla por un resumen ni incorporar contenido no solicitado.
+3. **Exportar archivos.** Convertir el Markdown vigente y aprobado al formato solicitado, sin añadir, resumir ni alterar el contenido académico. Si la aprobación se dio en pantalla, comprobar que el Markdown recoja esa versión y las modificaciones autorizadas antes de convertirlo.
 
-Si el investigador solicita una modificación antes de exportar, realizar primero la modificación y exportar la versión resultante. Si no puede determinarse con claridad cuál fue la última entrega que debe exportarse, solicitar la identificación del contenido antes de crear el archivo.
+Aplicar primero al Markdown los cambios de contenido solicitados. Verificar el resultado y exportarlo dentro del alcance autorizado. Pedir una precisión solo si no se puede identificar la versión aprobada o resolver una discrepancia con las decisiones disponibles.
 
-Cuando el investigador solicite **«vuelve a mostrarme»** un producto, regenerarlo desde cero con todas las decisiones vigentes y presentarlo nuevamente de forma completa. No limitarse a indicar que ya fue mostrado ni remitir a una presentación anterior.
+Cuando el investigador solicite **«vuelve a mostrarme»** un producto, regenerar desde cero su presentación completa en pantalla a partir del Markdown vigente. Si aún es una propuesta sin archivo, recuperar la versión más reciente con las decisiones vigentes. No limitarse a remitir a una presentación anterior.
 
 ### Fórmulas y ecuaciones en Markdown
 
@@ -57,13 +59,15 @@ Redactar los tres apartados en prosa continua, sin listas numeradas ni viñetas,
 
 ## PROCESAMIENTO
 
+### Contenido del Markdown del producto
+
+En los archivos Markdown de productos, incluir el contenido académico y los elementos metodológicos necesarios para interpretarlo o reproducirlo, incluidos los supuestos y cálculos pertinentes. Presentar fuera del archivo las notas de proceso, las etiquetas de estado provisional, las decisiones pendientes y los comentarios de planificación destinados a la revisión. Comunicar estas aclaraciones en pantalla conforme a OD-01 y registrar el estado de las decisiones cuando corresponda.
+
 ### Actualización de un Markdown existente
 
-La aprobación expresa de un cambio en un producto Markdown existente autoriza actualizar ese mismo archivo sin otra pregunta de guardado. Aplicar únicamente el ajuste aprobado, conservar su nombre, ubicación y ediciones manuales, y respaldar la versión anterior mediante OD-05.
+Aplicar la autorización de [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) y el resguardo de [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md). Actualizar solo lo aprobado en el archivo vigente, conservando nombre, ubicación y ediciones manuales.
 
-Verificar el cambio aprobado leyendo de nuevo el archivo antes de comunicar la tarea como terminada. Los productos existentes que se actualizan no se abren ni reabren en el panel derecho, navegador integrado u otro visor, salvo petición expresa. Registrar la decisión no sustituye actualizar el producto ni autoriza integrarlo en otro documento.
-
-Durante la iteración de un Markdown existente, si el ajuste sigue siendo una propuesta, ofrecer actualizar el archivo y solicitar su aprobación mediante OD-01. Si ya fue aprobado, ejecutar la actualización y confirmar que quedó guardada y verificada; no limitarse a decir «queda así».
+Releer el archivo, verificar el cambio y confirmar el guardado. No abrir ni reabrir el producto actualizado en ningún visor salvo petición expresa.
 
 ### Visualización del producto en el panel lateral
 
@@ -73,9 +77,9 @@ Usar por defecto dos paneles: conversación a la izquierda y archivo Markdown en
 
 Comprobar que la integración abra el archivo entregado. Distinguir entre apertura confirmada y solicitud de apertura en espera. Si no puede abrirse, informar la limitación y conservar la entrega mediante enlace y ubicación, sin afirmar que está visible.
 
-No generar HTML ni abrir el navegador integrado como requisito de entrega del Markdown. Usar una vista adicional únicamente cuando el investigador la solicite o el producto requiera una función que el visor no admita. Si requiere HTML u otro apoyo, guardarlo en Temporales conforme a OD-05 y generarlo desde el Markdown local vigente.
+No generar HTML ni abrir el navegador integrado como requisito de entrega. Si el investigador solicita otra vista o el visor no admite una función necesaria, generar el apoyo desde el Markdown vigente y gestionarlo mediante OD-05.
 
-Actualizar la fuente después de cambios autorizados, conservando las ediciones manuales. Si ya hay una vista abierta, conservarla sin abrir otra; no reabrirla por la actualización. No añadir contenido exclusivo a una vista auxiliar ni convertirla en un nuevo entregable. Distinguir el contenido del producto de los controles de interfaz y de la conversación ajena al documento.
+Si ya hay una vista abierta, conservarla sin abrir otra. No añadir contenido exclusivo a la vista ni convertirla en otro entregable. Separar el producto de los controles de interfaz y la conversación.
 
 ### Jerarquía de formato
 
@@ -109,17 +113,15 @@ Aplicar esta estructura visible:
 
 ### Denominación de las referencias bibliográficas
 
-Titular **Referencias bibliográficas** el apartado de fuentes citadas, tanto en pantalla como en archivos. Usar otra denominación solo por guía institucional, plantilla de destino o instrucción expresa. Si no hay fuentes bibliográficas, omitirlo sin apartado vacío ni declaración de ausencia.
+Aplicar la denominación definida en Estructura y formato de documentos (OD-04). Al integrar en un destino existente, conservar su denominación según Integración de documentos (OD-03).
 
 ### Cierre de la propuesta en pantalla
 
-Cerrar la propuesta, después de su último componente y de las referencias bibliográficas cuando correspondan, solicitando conformidad para crear el producto. Aplicar el formato de **Decisión requerida** de [OD-01](od-01-revision-y-aprobacion-de-productos.md), con respuesta **Sí** o **No**. No ofrecer exportaciones ni formatos adicionales. Aplicar las excepciones de producción directa; en la referencia 01, la aprobación expresa del enunciado autoriza su guardado sin otra pregunta.
+Aplicar el formato de decisión del paso 4, el cierre de los pasos 7 a 9 y las excepciones por producto de OD-01.
 
 ### Confirmación de decisiones de guardado
 
-Cuando se sugiera guardar una decisión o preferencia para futuras ejecuciones, ofrecer siempre una elección binaria entre **Sí** y **No**. Permitir que el investigador responda por voz con una de esas opciones o seleccione mediante un clic la opción correspondiente.
-
-Antes de entregar una corrección, comprobar si contiene una regla reutilizable. Si corresponde, ofrecer explícitamente guardarla, identificar la referencia u OD de destino y solicitar una elección entre **Sí** y **No**; una sugerencia informativa no sustituye esa pregunta. Si el guardado ya está autorizado, ejecutarlo y verificarlo sin volver a preguntar. Aplicar primero la corrección al producto.
+Aplicar el apartado Actualización y guardado de decisiones de OD-01 antes de entregar una corrección o proponer el registro de una preferencia.
 
 ### Ubicación del entregable
 
@@ -131,7 +133,7 @@ Antes de asignar el nombre, revisar los productos finales existentes en esa carp
 
 No usar automáticamente el número de la referencia ni reiniciar la secuencia al cambiar de formato. Usar el número consecutivo seguido del nombre del producto definido en la referencia metodológica y de la extensión correspondiente; respetar un nombre expresamente indicado por el investigador. Si no hay una serie numerada, usar un nombre descriptivo del contenido sin inventar una numeración.
 
-Los entregables producidos al ejecutar las referencias de **Ruta Maestra** se nombran con el número correlativo y el nombre del producto, sin añadir «versión 01», «versión 02» ni otros sufijos de versión; por ejemplo, **07. Fundamento teórico.md** y **11. Población y muestra.docx**.
+Los entregables producidos al ejecutar las referencias de **Ruta Maestra** se nombran con el número correlativo y el nombre del producto, sin añadir «versión 01», «versión 02» ni otros sufijos de versión; por ejemplo, **07. Fundamento teórico.md** y **11. Población y muestra.md**.
 
 Esta regla se aplica también a los archivos Markdown y prevalece sobre la preferencia general de nombres con versión para estos entregables. No autoriza sobrescribir archivos: respetar la instrucción aplicable cuando el destino ya exista.
 
@@ -163,11 +165,11 @@ Al crear, actualizar o reubicar ambos historiales, no generar enlaces entre ello
 
 ### Lectura vigente y producción incremental de Word
 
-Leer íntegramente cada archivo aplicable una sola vez durante la sesión y registrar su ruta, fecha, tamaño y huella. Reutilizar esa lectura si la versión no cambió, comprobándolo antes de actuar; releer completo únicamente el archivo modificado. No sustituir una primera lectura por memoria de otra sesión.
+Leer íntegramente cada archivo aplicable una sola vez durante la sesión y registrar su ruta, fecha, tamaño y huella. Reutilizar esa lectura si la versión no cambió, comprobándolo antes de actuar; releer completo únicamente el archivo modificado. No sustituir una primera lectura por memoria de otra sesión. En una integración, prevalecen las lecturas obligatorias de origen y destino de OD-03.
 
-Reunir los ajustes autorizados en un único paquete antes de procesar Word. Comparar el Word local vigente con el Markdown y sincronizar las ediciones manuales pertinentes en la fuente editable, sin descartarlas ni recuperar versiones anteriores. Resolver solo las diferencias que no puedan reconciliarse con las decisiones disponibles.
+Antes de una exportación solicitada, reunir los ajustes autorizados en el Markdown. Si existe un Word con ediciones manuales, conservarlo y contrastarlo con el Markdown. Incorporar a la fuente maestra únicamente los cambios de contenido autorizados. Consultar las discrepancias que no puedan resolverse con los acuerdos vigentes.
 
-Para cambios localizados, editar incrementalmente los elementos autorizados del DOCX vigente, después de sincronizar el contenido con el Markdown. Evitar reconstruir todo el documento cuando no sea necesario; preservar sus tablas, ecuaciones, estilos y modificaciones manuales ajenas al cambio. Una conversión nueva parte del Markdown verificado.
+En una exportación nueva, partir del Markdown verificado. Para actualizar un Word a solicitud expresa, aplicar los cambios localizados en una copia del DOCX, preservando tablas, ecuaciones, estilos y ajustes manuales compatibles. Comprobar la correspondencia con la fuente maestra antes de entregar.
 
 Reutilizar los ayudantes de procesamiento y comprobar antes de paginar las secciones, pies, marcadores de destino y propiedades de conservación con el siguiente párrafo (KeepWithNext). Insertar primero el campo PAGE y aplicar después su alineación centrada, para evitar que la inserción revierta el formato del número.
 
@@ -179,7 +181,7 @@ Asignar la ejecución y la evaluación independiente a responsables distintos qu
 
 ### Verificación proporcional
 
-Antes de guardar o exportar un producto con citas y referencias bibliográficas, comprobar su cumplimiento mediante [OD-04](od-04-estructura-y-formato-de-documentos.md), apartado Cumplimiento del estilo de citas y referencias. Corregir las discrepancias verificables e informar los datos pendientes; no declarar cumplimiento completo mientras subsistan.
+Antes de guardar o exportar un producto con citas o referencias bibliográficas, aplicar el apartado Cumplimiento del estilo de citas y referencias de [Estructura y formato de documentos](od-04-estructura-y-formato-de-documentos.md). En una integración sin normalización ni exportación, aplicar el alcance de OD-03.
 
 Ajustar la verificación al formato, al alcance del cambio y al riesgo de pérdida o alteración. No releer contenido que no haya cambiado ni repetir comprobaciones ya válidas. La entrega de un archivo no obliga a analizarlo nuevamente; aplicar las instrucciones específicas de cada formato.
 
@@ -209,9 +211,9 @@ Si el investigador incorpora manualmente archivos de una tanda durante la misma 
 
 **Referencia 04.** Actualiza la matriz local vigente sin regenerarla; conserva las correcciones manuales, la numeración y las decisiones anteriores. Añade las incorporaciones al registro y vincula las versiones con una entrada por documento, sin eliminar originales.
 
-**Referencia 04.** Crear directamente la Evaluación y selección de la bibliografía en Markdown, sin mostrarla antes ni pedir conformidad para guardarla. Usar Evaluación y selección de la bibliografía como nombre y título interior, conforme al correlativo común. No exportarla a Word. Su creación no aprueba el corpus: confirmar ubicación y solicitar la selección del investigador.
+**Referencia 04.** Aplicar la creación directa de OD-01. Usar Evaluación y selección de la bibliografía como nombre y título interior del Markdown, conforme al correlativo común. No exportar a Word.
 
-**Referencia 04.** En la matriz, enlaza el título abreviado al archivo disponible y conserva el aporte breve comprobado. Mantén esos accesos al actualizar ubicaciones; conserva las cuatro columnas, las categorías de pertinencia y las decisiones establecidas en Evaluación y selección de bibliografía.
+**Referencia 04.** Mantener operativos los enlaces de los títulos abreviados a cada fuente local al cambiar de ubicación los archivos. Respetar la estructura y las decisiones de [Evaluación y selección de bibliografía](04-seleccion-de-la-bibliografia.md).
 
 **Referencia 04.** En selección documental, crear o reutilizar `Literatura recuperada/Referencias bibliográficas`. Mover únicamente archivos expresamente seleccionados; conservar nombres, numeración y contenido.
 
@@ -225,17 +227,17 @@ Conservar nombres y numeración, comprobar integridad, registrar origen y destin
 
 ### Producción específica de los productos metodológicos
 
-**Referencia 01.** Al presentar la propuesta en pantalla, usar el encabezado de nivel 3 `### Propuesta de enunciado` y, debajo, escribir el texto completo del enunciado en negrita dentro de un bloque de cita Markdown (`> **Enunciado completo.**`). Para el enunciado, usar `01. Enunciado del estudio.md` y título interior `Enunciado del estudio`, conforme a su condición inicial autónoma. La aprobación expresa del enunciado autoriza crear y verificar directamente el Markdown, sin una segunda pregunta ni una solicitud adicional de guardado. Conservar únicamente el título y la oración aprobada; registrar el nivel confirmado fuera del archivo final. Entregar el enlace y la ubicación; aplicar la apertura inicial y la excepción de actualizaciones definidas en esta OD. Esta excepción se limita a la referencia 01; conservar las autorizaciones de los demás productos y su condición autónoma definida en OD-03.
+**Referencia 01.** Al presentar la propuesta en pantalla, usar el encabezado de nivel 3 `### Propuesta de enunciado` y, debajo, escribir el texto completo del enunciado en negrita dentro de un bloque de cita Markdown (`> **Enunciado completo.**`).
 
-**Referencia 02.** En el planteamiento, ubicar Análisis para revisión después del texto y antes de las referencias bibliográficas, con el formato de cita Markdown de esta OD. Excluir análisis y comentarios del producto final y comunicar pendientes por separado.
+Para el enunciado, usar `01. Enunciado del estudio.md` y título interior `Enunciado del estudio`, conforme a su condición inicial autónoma. Aplicar la autorización de OD-01 y respetar el contenido final de [Enunciado del estudio](01-enunciado-del-estudio.md). Entregar enlace y ubicación según las reglas de apertura y actualización.
 
-**Referencia 05.** Crear directamente la Matriz de selección de antecedentes en Markdown, sin presentar previamente su contenido en el chat ni solicitar conformidad para guardarla. Aplicar las reglas de apertura inicial y actualizaciones de esta OD. Conservar en toda vista el contenido común y el orden definidos en [Selección de antecedentes investigativos](05-seleccion-de-antecedentes-investigativos.md).
+**Referencia 02.** Aplicar el formato de cita Markdown al Análisis para revisión. Colocarlo entre el texto académico y las referencias bibliográficas. Excluirlo del producto final junto con los comentarios de revisión y comunicar los pendientes por separado.
 
-En su vista, presentar las nueve columnas completas dentro del ancho disponible, con texto ajustable y altura natural. Evitar el desplazamiento horizontal, contenido oculto o barras que simulen que todo cabe; permitir recorrer las filas verticalmente. Generar la vista desde el Markdown vigente, sin información exclusiva, conforme a Visualización del producto en el panel lateral.
+**Referencia 05.** Crear la Matriz de selección de antecedentes en Markdown según OD-01. Aplicar las reglas de apertura inicial y actualización. Conservar el contenido y el orden de [Selección de antecedentes investigativos](05-seleccion-de-antecedentes-investigativos.md).
 
-**Referencia 05.** En Documento, enlaza autor y año al archivo original y conserva numeración y título abreviado. Presenta las siete columnas de Selección de antecedentes investigativos, sin puntuaciones, bonificaciones ni algoritmo; conserva el orden aprobado o la numeración original.
+Mostrar todas las columnas de la matriz completas dentro del ancho disponible, con texto ajustable y altura natural. Permitir el desplazamiento vertical sin ocultar contenido, simular el ajuste con barras ni exigir desplazamiento horizontal. Aplicar Visualización del producto en el panel lateral.
 
-**Referencia 05.** Actualiza el Markdown y su vista desde la fuente local vigente, con respaldo mediante OD-05. Conserva la identificación, los enlaces, los estados y las incidencias de las fuentes restantes al organizar los archivos elegidos; la vista no mantiene información exclusiva.
+**Referencia 05.** Al organizar los archivos elegidos, actualizar el Markdown y su vista según los apartados generales de actualización y visualización. Conservar la identificación, enlaces, estados e incidencias de las fuentes restantes.
 
 **Referencia 06.** En antecedentes, separar identificación, publicación y resumen con una línea en blanco y sin sangrías; mantener también las referencias bibliográficas sin sangrías.
 
@@ -243,15 +245,15 @@ En la propuesta, presentar Estado del arte entre líneas horizontales y dentro d
 
 **Referencia 08.** El cuadro de variables final se presenta sin colores ni recursos dependientes de un procesador de textos. Mantener apoyos sobre extracción, adaptación, trazabilidad y pendientes fuera del cuadro académico final; la referencia 08 conserva cuatro columnas y descripción en prosa debajo.
 
-**Referencia 13.** Para técnicas de recolección, usar correlativo del proyecto y nombre completo Técnicas, estrategias y procedimientos de recolección de datos, sin abreviarlo a «Recolección de datos». Al comprobar extensión y proporción, excluir títulos y normalizar espacios y saltos consecutivos; no rellenar ni recortar contenido necesario para alcanzar la meta.
+**Referencia 13.** Usar el correlativo del proyecto y el título completo de [Técnicas de recolección de datos](13-tecnicas-de-recoleccion-de-datos.md) definido en PRODUCTO. Para medir extensión y proporción, excluir títulos y normalizar espacios y saltos consecutivos. Evitar rellenos y conservar el contenido necesario.
 
-**Referencia 14.** En el plan de análisis, conservar literalmente la narración aprobada en futuro y en el mismo orden; no resumir, reescribir ni reorganizar después de aprobación. Retirar de la versión final tabla de intenciones, comentarios de revisión y bloques de decisiones.
+**Referencia 14.** Conservar literalmente la narración aprobada del [Plan de análisis de datos](14-plan-de-analisis-de-datos.md), en futuro y en el mismo orden. Excluir de la entrega la tabla de intenciones, los comentarios de revisión y los bloques de decisiones.
 
 **Referencia 15.** Para matrices, registrar antes de procesar nombre, ruta, tamaño y huella de cada insumo cuando el formato lo permita. Antes de escribir, comprobar que el destino sea distinto de todos los insumos y no sobrescriba archivos existentes.
 
 Crear siempre un archivo nuevo e independiente, incluso si la matriz original es completa y correcta; puede contener datos idénticos. Reabrir y verificar estructura; recalcular al finalizar huellas de insumos. Si alguna cambia, no entregar y registrar incidencia.
 
-**Referencia 16.** Guardar el documento científico integrado en Markdown en la raíz autorizada. El nombre del producto va en mayúsculas y conserva el correlativo correspondiente en los tres destinos, según las reglas comunes de numeración.
+**Referencia 16.** Al crear un documento científico integrado, guardarlo en Markdown en la raíz autorizada. Para un destino existente, conservar nombre y ubicación según OD-03. El nombre del producto va en mayúsculas y conserva el correlativo correspondiente en los tres destinos, según las reglas comunes de numeración.
 
 - **Informe final (tesis):** `N. INFORME FINAL (TESIS).md`.
 - **Proyecto de investigación:** `N. PROYECTO DE INVESTIGACIÓN.md`.
@@ -269,7 +271,7 @@ Mantener legibles las salidas mediante orientación o división cuando resulte n
 
 ### Exportación de matrices de datos
 
-Entregar la matriz de la referencia quince principalmente en SPSS (`.sav`); en su defecto, usar Excel (`.xlsx`). No entregar CSV. Aplicar la numeración común seguida del nombre del producto; por ejemplo, `15. Matriz de datos.sav` si quince es el número consecutivo disponible. Identificar los datos simulados en la descripción y los metadatos, sin añadir ese calificativo al nombre del producto.
+Entregar la matriz principalmente en SPSS (`.sav`); en su defecto, usar Excel (`.xlsx`). No entregar CSV. Aplicar la numeración común seguida del nombre del producto; por ejemplo, `15. Matriz de datos.sav` si quince es el número consecutivo disponible. No añadir calificativos al nombre del producto. Para identificar matrices vacías o simuladas, aplicar [Creación de la matriz de datos](15-creacion-de-la-matriz-de-datos.md).
 
 Conservar el orden de variables, etiquetas, categorías y niveles de medición que admita el formato. En Excel, incluir el diccionario de variables y sus codificaciones en una hoja adicional. Aplicar la verificación proporcional definida en esta operación. Mantener disponibles las dependencias de generación para reutilizarlas en entregas posteriores.
 
@@ -316,15 +318,31 @@ Conservar en Markdown los rótulos de acceso local de la bibliografía y sus enl
 
 ### Aplicaciones específicas de la conversión a Word
 
-- Al convertir el producto de la referencia 17, presentar cada tabla en una página distinta. Colocar encima el título de la tesis o enunciado y, debajo, el número y subtítulo de la tabla; situar después las aclaraciones, notas, abreviaturas, categorías de referencia y la interpretación.
+**Conversión a Word del capítulo de resultados**
+
+1. **Referencia autorizada.** Conservar el contenido aprobado y seguir el modelo Word autorizado para resultados. Las siete páginas del ejemplo son un resultado de su contenido, no una extensión obligatoria.
+
+2. **Inicio de cada salida.** Presentar cada tabla o figura principal en una página distinta, permitiendo continuaciones cuando sean necesarias. No añadir título general de capítulo ni repetir el enunciado del estudio encima de cada salida, salvo instrucción expresa.
+
+3. **Número y título.** Colocar el número en negrita y el título descriptivo en cursiva, en párrafos separados y alineados a izquierda, con los espacios físicos del modelo. Incluir el tamaño analítico en el título cuando corresponda al formato aprobado; no fijar un valor universal.
+
+4. **Bordes de resultados.** Como excepción a la cuadrícula general, usar líneas horizontales negras de 0,75 puntos en la parte superior, debajo del encabezado y al cierre, sin verticales ni sombreado. En tablas de características, separar los bloques de variables mediante horizontales de 0,5 puntos, sin dividir cada categoría.
+
+5. **Agrupación de características.** Mostrar el nombre de cada variable en la primera fila de su bloque cuando el modelo aprobado así lo organice; dejar vacías las celdas siguientes sin fusionarlas ni eliminar categorías. Conservar las particularidades de la referencia, sin convertir excepciones aisladas en reglas universales.
+
+6. **Tablas y figura.** Mantener tablas nativas editables, centradas, con anchuras ajustadas al contenido; texto descriptivo a izquierda y valores centrados, interlineado de 1,15 en celdas, encabezados repetibles y filas indivisibles. Mantener la figura proporcionada, su proporción y su resumen estadístico asociado en la misma página cuando quepan legiblemente.
+
+7. **Contenido y comprobación.** Incorporar únicamente las notas y aclaraciones aprobadas; no generar interpretación narrativa durante una conversión. Revisar todas las páginas de la copia renderizada y conservar intacto el Word manual. La adopción del formato no autoriza sincronizar cambios de contenido hacia el Markdown.
+
 - Al convertir el producto de la referencia 19, iniciar cada sección en una página nueva: primero Conclusiones y, en otra página, Recomendaciones.
 
 #### Aplicación específica de la referencia 20
 
-- Generar el Documento científico subsanado en Word únicamente desde el informe final Markdown verificado. Separar carátula y cuerpo en secciones independientes, con pies desvinculados. Dejar la carátula sin número visible e iniciar con 1 en la segunda página física; continuar con cifras arábigas, centradas en la parte inferior, sin introducir páginas en blanco.
+- La referencia 20 concluye con la entrega del Markdown subsanado. Aplicar estas reglas únicamente si se solicita exportarlo a Word conforme a INSUMOS. Partir de la versión vigente, aprobada y verificada. Reservar el formato de carátula, capítulos y páginas de tesis para ese destino.
+- Para la tesis, separar carátula y cuerpo en secciones independientes, con pies desvinculados. Dejar la carátula sin número visible e iniciar con 1 en la segunda página física. Continuar con cifras arábigas centradas al pie, sin introducir páginas en blanco.
 - Construir la carátula sin el rótulo «Informe final de tesis». Centrar, en este orden, «Universidad o institución», «Escuela o dependencia académica», «Unidad de posgrado o facultad», «[Insertar emblema institucional]», el título, los campos de autor, grado o especialidad y asesor, «Ciudad, país» y «Año». No añadir dos puntos ni líneas a los tres primeros elementos, a ciudad y país ni al año.
 - Aplicar 11 puntos después de la carátula. Centrar Índice, Resumen, Abstract e Introducción, e iniciar Resumen, Abstract e Introducción en páginas nuevas. Mostrar en el índice como máximo tres niveles, excluir los de cuatro o más y presentar cada anexo sin desplegar sus apartados internos.
-- Mantener los títulos de capítulos alineados a la izquierda e iniciar en página nueva los capítulos II, III, IV y V. En 2.4 Variables, omitir el cuadro y conservar los listados de variables auxiliares y de estudio. En Resultados, iniciar cada tabla en página nueva y repetir encima el título del estudio.
+- Mantener los títulos de capítulos alineados a la izquierda e iniciar en página nueva los capítulos II, III, IV y V. En 2.4 Variables, omitir el cuadro y conservar los listados de variables auxiliares y de estudio. En Resultados, aplicar las pautas de «Conversión a Word del capítulo de resultados», respetando la jerarquía del formato de destino.
 - Colocar Conclusiones inmediatamente después del título del Capítulo V. Iniciar Recomendaciones, Referencias bibliográficas y Anexos en páginas nuevas; colocar Anexo 1 inmediatamente después de Anexos y comenzar cada anexo desde el Anexo 2 en una página nueva.
 - Aplicar la actualización hasta estabilidad y la auditoría completa definidas en Lectura vigente y producción incremental de Word. No reutilizar un índice de una versión anterior ni restaurar contenido descartado al reconstruirlo.
 - Cotejar todas las entradas del índice con el título de destino y su número impreso en el PDF o renderizado del Word definitivo. Comprobar expresamente la carátula sin número y el 1 en la segunda página física, sin conformarse con la presencia del campo o con un aviso de actualización correcta.
@@ -361,19 +379,19 @@ Excluir consultas preventivas o realizadas solo para comprobar que una referenci
 
 ### Documento Word final
 
-Aplicar las condiciones de fuente y solicitud de conversión establecidas en INSUMOS. Antes de entregar el Word, completar creación, corrección y verificación; mantener no visibles los archivos intermedios, copias de revisión y el entregable final durante el procesamiento.
+Aplicar las condiciones de exportación de INSUMOS. Antes de entregar el Word, verificar su contenido y formato. Si hace falta corregir contenido, actualizar primero el Markdown y repetir la conversión afectada. Mantener ocultos los archivos de trabajo y el entregable durante el procesamiento.
 
 Si se requiere Microsoft Word, procesar una copia temporal en una instancia no visible. Cerrar el documento y la instancia utilizada al terminar, incluso ante errores, sin cerrar instancias ni documentos del investigador. No mostrar archivos temporales o preliminares.
 
 Evitar conexiones de automatización concurrentes sobre el mismo archivo. Liberar las conexiones y los bloqueos de procesamiento antes de guardar el entregable definitivo. Después de comunicar la entrega, no continuar modificándolo en segundo plano; cualquier nueva corrección deberá completar nuevamente el ciclo de procesamiento y verificación antes de presentar el resultado.
 
-Después de crear o integrar un Word, entregar su enlace y ubicación sin abrirlo ni ofrecer abrirlo en ningún programa o visor. La entrega concluye cuando el archivo definitivo está guardado, los bloqueos están liberados y se ha comunicado su ubicación.
+Después de exportar o actualizar un Word, entregar su enlace y ubicación sin abrirlo ni ofrecer abrirlo en ningún programa o visor. La entrega concluye cuando el archivo definitivo está guardado, los bloqueos están liberados y se ha comunicado su ubicación.
 
 ### Aplicación específica de la referencia 21
 
 Antes de cerrar Formalización, verificar la norma editorial aplicable y su edición vigente (APA, Vancouver u otra), según el procedimiento de la referencia 21. Registrar el alcance revisado, las adaptaciones aprobadas y los hallazgos pendientes. No declarar cumplimiento editorial completo por verificar únicamente índice, numeración o enlaces; reunir las correcciones de la dimensión antes de editar el Word.
 
-Agrupar las modificaciones del Word por dimensión evaluada. Recoger primero las decisiones sobre sus observaciones y aplicar el bloque autorizado en una sola actualización, con respaldo y verificación del archivo resultante. No editar ni guardar el Word por cada campo o paso de subsanación. Después, ejecutar la reevaluación y actualizar el dictamen conforme a la autorización vigente.
+Agrupar las modificaciones del Word por dimensión evaluada. Recoger primero las decisiones sobre sus observaciones y aplicar el bloque autorizado en una sola actualización, con respaldo según OD-05 y verificación del archivo resultante. No editar ni guardar el Word por cada campo o paso de subsanación. Después, ejecutar la reevaluación y actualizar el dictamen conforme a la autorización vigente.
 
 Generar el **Dictamen de evaluación integral** como PDF en papel A4, orientación vertical y diseño monocromático, sin colores. Guardarlo en la raíz autorizada y verificar su estructura, paginación y renderizado. Exportarlo adicionalmente a Word solo cuando se solicite, sin sustituir el PDF.
 

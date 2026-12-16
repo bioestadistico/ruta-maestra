@@ -67,7 +67,7 @@ El contexto poblacional sintetiza composición demográfica y condiciones social
 
 ### Propuesta para revisión
 
-Presenta título y texto académico con citas, seguidos de **Análisis para revisión**, fuera del contenido académico, y de las referencias utilizadas. El análisis muestra observaciones, alternativas, ajustes, pendientes y su efecto; aplica [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) para revisar y acordar el contenido y [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) a los apoyos.
+Conserva el título, el texto académico con citas y las referencias utilizadas. En **Análisis para revisión**, expón observaciones, alternativas, ajustes, pendientes y sus efectos. Acuerda el contenido según [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) y presenta el análisis según [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
 
 ### Producto aprobado
 

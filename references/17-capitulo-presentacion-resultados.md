@@ -25,33 +25,33 @@ Incorporar las hipótesis, el diseño, la unidad de análisis, la población y e
 
 ### Ejecución del análisis
 
-4. **Precisar la ejecución.** Recuperar procedimientos, parámetros, contrastes, ajustes y salidas del plan por objetivo. En cuantitativos, comprobar nivel investigativo, objetivo estadístico, tipo de variable, tipo de estudio, diseño del estudio y comportamiento de los datos.
+1. **Precisar la ejecución.** Recuperar procedimientos, parámetros, contrastes, ajustes y salidas del plan por objetivo. En cuantitativos, comprobar nivel investigativo, objetivo estadístico, tipo de variable, tipo de estudio, diseño del estudio y comportamiento de los datos.
 
-5. **Comprobar condiciones.** Evaluar supuestos y alternativas con significancia, intervalos y multiplicidad acordados. Si falta una decisión indispensable o cambia el plan, presentar opciones y consecuencias antes de analizar; documentar controles de supuestos en Métodos o auxiliares.
+2. **Comprobar condiciones.** Evaluar supuestos y alternativas con significancia, intervalos y multiplicidad acordados. Si falta una decisión indispensable o cambia el plan, presentar opciones y consecuencias antes de analizar; documentar controles de supuestos en Métodos o auxiliares.
 
-6. **Ejecutar y conservar evidencia.** Analizar por objetivos, dependencia y diseño muestral; conservar instrucciones, parámetros y salidas reproducibles, distinguiendo análisis previstos, exploratorios, de sensibilidad y posteriores a revisión. Resguardar cálculos intermedios mediante [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md).
+3. **Ejecutar y conservar evidencia.** Analizar por objetivos, dependencia y diseño muestral. Distinguir análisis previstos, exploratorios, de sensibilidad y posteriores a revisión. Preservar la evidencia reproducible según [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md).
 
    En la ruta cualitativa, aplicar el procedimiento aprobado a fuentes y unidades de sentido. Documentar categorías, evidencia y decisiones; distinguir categorías previstas y emergentes, sin añadir evidencia ni alterar su contexto de procedencia.
 
 ### Interpretación y presentación
 
-7. **Desarrollar cada resultado.** Articular presentación, descripción y resultado del análisis; interpretar estadísticamente cuando corresponda al objetivo o caracterizar sin decisión inferencial. Mostrar estimaciones, incertidumbre, efecto, tamaño analítico y faltantes pertinentes.
+4. **Desarrollar cada resultado.** Articular presentación, descripción y resultado del análisis; interpretar estadísticamente cuando corresponda al objetivo o caracterizar sin decisión inferencial. Mostrar estimaciones, incertidumbre, efecto, tamaño analítico y faltantes pertinentes.
 
-   Interpretar magnitud y dirección sin reducir la lectura al valor p ni equiparar significancia e importancia científica. Mostrar indicadores de desempeño o diagnóstico pertinentes al objetivo, separados de controles de supuestos del paso 5.
+   Interpretar magnitud y dirección sin reducir la lectura al valor p ni equiparar significancia e importancia científica. Mostrar indicadores de desempeño o diagnóstico pertinentes al objetivo, separados de controles de supuestos del paso 2.
 
    En la ruta cualitativa, comunicar categorías, significados y evidencia verificable con su contexto. No atribuir frecuencias, asociaciones ni inferencias estadísticas no evaluadas; elegir texto, tablas o figuras según su aporte a la comprensión.
 
-8. **Organizar salidas.** Usar texto para hallazgos breves, tablas para valores y comparaciones y figuras para patrones. Vincular cada salida cuantitativa con su objetivo y justificar varias para uno mismo; comprobar autosuficiencia, unidades, categorías, denominadores y abreviaturas, según las condiciones de PRODUCTO.
+5. **Organizar salidas.** Usar texto para hallazgos breves, tablas para valores y comparaciones y figuras para patrones. Vincular cada salida cuantitativa con su objetivo y justificar varias para uno mismo; comprobar autosuficiencia, unidades, categorías, denominadores y abreviaturas, según las condiciones de PRODUCTO.
 
    En caracterización, seguir el orden del cuadro de operacionalización sin separar numéricas y categóricas en bloques o tablas. Usar por defecto promedio e intervalo de confianza del 95 % para numéricas, y frecuencia y porcentaje para categóricas; conservar decisiones específicas y calcular incertidumbre según diseño.
 
-   Aplicar [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) a tablas y figuras e [Integración de documentos](od-03-integracion-de-documentos.md) a su incorporación, con sus reglas de composición y autorización. Conservar el vínculo con las fuentes comprobado en los pasos 6 y 7.
+   Aplicar [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) a tablas y figuras e [Integración de documentos](od-03-integracion-de-documentos.md) a su incorporación, con sus reglas de composición y autorización. Conservar el vínculo con las fuentes comprobado en los pasos 3 y 4.
 
-9. **Verificar la entrega.** Contrastar cifras y lectura técnica con ejecución reproducible, y hallazgos cualitativos con fuentes y acuerdos. Comprobar PRODUCTO, orden por objetivos, alcance, plantilla y encargo, incluidas las salidas exclusivamente tabulares.
+6. **Verificar la entrega.** Contrastar cifras y lectura técnica con ejecución reproducible, y hallazgos cualitativos con fuentes y acuerdos. Comprobar PRODUCTO, orden por objetivos, alcance, plantilla y encargo, incluidas las salidas exclusivamente tabulares.
 
 ## PRODUCTO
 
-Presentar tablas y figuras sin párrafos inferiores que repitan o comenten resultados. Añadir solo notas breves para abreviaturas, denominadores, categorías de comparación, pruebas o convenciones gráficas, según el formato del investigador. En APA, colocar las aclaraciones debajo, precedidas por «Nota.» con la palabra en cursiva.
+En el capítulo independiente, presentar tablas y figuras sin párrafos inferiores que repitan o comenten resultados. Añadir solo notas breves para abreviaturas, denominadores, categorías de comparación, pruebas o convenciones gráficas, según el formato del investigador. En APA, colocar las aclaraciones debajo, precedidas por «Nota.» con la palabra en cursiva.
 
 ### Producto provisional
 
@@ -61,6 +61,6 @@ Presentar conforme a [Revisión y aprobación de productos](od-01-revision-y-apr
 
 Crear según las operaciones de revisión y presentación citadas. En la ruta cuantitativa, omitir título de capítulo, introducción y encabezados intermedios según la jerarquía de formato de Presentación y entrega de productos. Aplicar STROBE solo como guía externa de contenido cuando corresponda o se solicite.
 
-Incorporar el capítulo con autorización mediante la regla específica de resultados de Integración de documentos. Conservar evidencia reproducible conforme al paso 6 y Gestión de archivos auxiliares, vinculada con fuentes y producto aprobado para comprobaciones posteriores.
+Para incorporar el capítulo autorizado al informe final, aplicar la regla específica de [Integración de documentos](od-03-integracion-de-documentos.md) sobre resultados sin notas. Si se pierde información esencial, presentar el ajuste antes del traslado. Conservar el vínculo con la evidencia del paso 3.
 
 Los resultados aprobados aportan hallazgos y lectura técnica a [Capítulo de discusión](18-capitulo-discusion-resultados.md) y sustentan [Conclusiones y recomendaciones](19-conclusiones-y-recomendaciones.md). Mantener correspondencia con objetivos y fuentes, sin incorporar comentarios de revisión al capítulo.

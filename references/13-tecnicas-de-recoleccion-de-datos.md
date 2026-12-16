@@ -59,7 +59,7 @@ Presentar primero una tabla con columnas separadas para variable, fuente y tipo 
 
 ### Producto final
 
-El producto final es **Técnicas, estrategias y procedimientos de recolección de datos**. Crear y entregar el contenido revisado conforme a las reglas de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md), con ese título completo. Presentar sin numeración interna el título y estos apartados:
+El producto final es **Técnicas, estrategias y procedimientos de recolección de datos**. Conservar el título completo y los tres apartados siguientes en el orden indicado. Aplicar [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) al formato y a la entrega de cada versión.
 
 - **Técnicas de recolección de datos**.
 - **Estrategias de recolección de datos**.

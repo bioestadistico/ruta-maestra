@@ -61,7 +61,7 @@ Comprende la información disponible sobre la población o institución destinat
 
 Presentar primero las conclusiones de los objetivos secundarios y cerrar con la del objetivo principal, usando los rótulos ordinales establecidos. Después, presentar las recomendaciones derivadas de los hallazgos y la discusión.
 
-Aplicar los destinatarios y el orden de mitigación y continuidad definidos en los pasos 7 y 8. Mostrar la correspondencia con objetivos, resultados y alcance, señalando solo las precisiones que requieran revisión. Aplicar las reglas de la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) para presentación y de la [gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md) para auxiliares.
+Aplicar los destinatarios y el orden de mitigación y continuidad definidos en los pasos 7 y 8. Presentar la propuesta según [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) y conservar los apoyos mediante [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md).
 
 ### Producto final
 

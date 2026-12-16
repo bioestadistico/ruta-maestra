@@ -61,6 +61,6 @@ La población es el conjunto de unidades sobre las que recae el interés del est
 
 ### Revisión y producción
 
-Incluir **Referencias bibliográficas** de las fuentes citadas para contexto poblacional y parámetros del cálculo. Mantener fórmulas editables en Word, con símbolos, sustitución y resultado; redactar los apartados anteriores como texto, sin convertir el producto en una tabla.
+Incluir **Referencias bibliográficas** de las fuentes citadas para el contexto poblacional y los parámetros del cálculo. Presentar las fórmulas con símbolos, sustitución y resultado. Si se solicita la exportación a Word, conservarlas editables. Redactar los apartados en prosa, sin convertir el producto en una tabla.
 
 Aplicar [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) para revisar y [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) para producir y entregar, incluida la construcción técnica de ecuaciones. Conservar las decisiones aprobadas y las condiciones del plan al cambiar de formato.

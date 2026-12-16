@@ -65,7 +65,7 @@ Comprende las incidencias de recolección, cambios metodológicos, exclusiones y
 
 La propuesta se organiza por objetivos, hallazgos o temas analíticos y conserva el orden de las salidas consecutivas. Cada bloque contiene interpretación, alcances y limitaciones documentadas, comparación con antecedentes, sustento teórico pertinente y aporte del estudio.
 
-Al final del texto de discusión, incluir **Referencias bibliográficas** con las referencias completas de las fuentes citadas. Comprobar su presentación y datos mediante Estructura y formato de documentos, y gestionar las precisiones pendientes mediante Revisión y aprobación de productos.
+Cerrar la discusión con **Referencias bibliográficas** completas para las fuentes citadas. Aplicar la comprobación del paso 6 y resolver las precisiones pendientes conforme al paso 7, conservando la correspondencia entre cada comparación y su fuente.
 
 ### Producto final
 

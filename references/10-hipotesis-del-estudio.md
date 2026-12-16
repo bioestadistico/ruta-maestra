@@ -17,7 +17,7 @@ La hipótesis del estudio es una proposición contrastable que anticipa una afir
 
 **Nivel investigativo:** Nivel investigativo aprobado que orienta la pertinencia y naturaleza de la hipótesis junto con el propósito y los objetivos, sin determinar por sí solo su obligatoriedad ni reabrir decisiones.
 
-**Antecedentes y marco teórico:** Hallazgos y explicaciones que fundamentan la proposición científica. Distinguir evidencia consistente, resultados contradictorios y vacíos; anticipar una dirección solo cuando las fuentes lo permitan.
+**Marco teórico y antecedentes:** Explicaciones teóricas que fundamentan la proposición científica y hallazgos empíricos que la complementan. Distinguir evidencia consistente, resultados contradictorios y vacíos; anticipar una dirección solo cuando las fuentes lo permitan.
 
 **Decisiones del investigador:** Preferencias aprobadas sobre dirección, formulación científica o estadística y desglose gramatical, diferenciadas de las propuestas y de las exigencias institucionales.
 
@@ -35,13 +35,13 @@ La hipótesis del estudio es una proposición contrastable que anticipa una afir
 
 ### Construcción del planteamiento
 
-4. **Definir la estructura y dirección.** Establecer un único sistema global referido al objetivo principal y decidir, según el objetivo y la evidencia, si será no direccional o anticipará un sentido. Alinear la lateralidad con la pregunta y el análisis previsto. Cuando la dirección requiera elección del investigador, explicar sus consecuencias y recomendar la opción más coherente sin asumir la decisión.
+4. **Definir la estructura y dirección.** Establecer un único sistema global referido al objetivo principal y decidir, según el objetivo y la evidencia, si será no direccional o anticipará un sentido. Definir la formulación estadística, la lateralidad y el procedimiento de contraste en el [Plan de análisis de datos](14-plan-de-analisis-de-datos.md). Cuando la dirección requiera elección del investigador, explicar sus consecuencias y recomendar la opción más coherente sin asumir la decisión.
 
-5. **Formular el sistema lógico.** Formular primero H₁ como afirmación del investigador sobre las variables del objetivo principal y la población; después derivar H₀ como su oposición lógica.
+5. **Formular el sistema lógico.** Definir H₁ como afirmación del investigador sobre las variables del objetivo principal y la población, y H₀ como su oposición lógica. Presentar primero H₀ y después H₁ en el sistema lógico.
 
    No duplicar el par por objetivos secundarios, dimensiones, indicadores o resultados desagregados. Las dimensiones pueden aclararse entre paréntesis; un desglose solicitado es una expansión gramatical subordinada al mismo H₀ o H₁, no un conjunto de hipótesis independientes.
 
-6. **Construir la estructura gramatical.** Articular como fundamento la evidencia y las explicaciones que sostienen el razonamiento, y derivar la deducción correspondiente a H₁. Separar los hallazgos previos de la proposición que se contrastará, sin convertir una asociación en afirmación causal ni añadir mecanismos no sustentados. Usar «Dado que…» y «Es probable que…» solo por preferencia aprobada.
+6. **Construir la estructura gramatical.** Redactar dos párrafos sin subtítulos internos. Iniciar el fundamento con «Dado que…». Dar prioridad al sustento teórico y mantener en este párrafo toda argumentación, citas y evidencia empírica complementaria. Iniciar la deducción con «Es probable que…» y expresar únicamente la afirmación que corresponde a H₁, sin citas ni explicaciones. Conservar el alcance del estudio y evitar atribuir causalidad a una asociación.
 
 ### Verificación del sistema
 
@@ -51,22 +51,18 @@ La hipótesis del estudio es una proposición contrastable que anticipa una afir
 
 8. **Verificar la contrastación y la presentación.** Identificar los datos, indicadores y análisis que permitirán evaluar el sistema y dejar pendientes las precisiones que dependan del plan de análisis.
 
-   Distinguir rechazar de no rechazar H₀, sin convertir la decisión en prueba definitiva de verdad o falsedad. Separar observaciones, alternativas y pendientes de la formulación propuesta. Si no corresponde hipótesis, conservar solo su justificación metodológica.
-
 ## PRODUCTO
 
 ### Producto provisional
 
-Presentar el **Planteamiento de hipótesis** con **Formulación estadística prevista**, **Sistema lógico de hipótesis** y **Estructura gramatical**, en ese orden. Gestionar explicaciones, alternativas y pendientes mediante la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md).
+Presentar el **Planteamiento de hipótesis** con **Sistema lógico de hipótesis** y **Estructura gramatical**, en ese orden. Gestionar explicaciones, alternativas y pendientes mediante la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md).
 
-La **Formulación estadística prevista** anticipa la expresión correspondiente al análisis aprobado, separada del sistema lógico y con las precisiones pendientes del plan de análisis.
+El **Sistema lógico de hipótesis** presenta primero H₀ y después H₁ como formulaciones opuestas sobre las variables del objetivo principal y la población. Un desglose solicitado permanece subordinado al par único y no constituye hipótesis adicionales.
 
-El **Sistema lógico de hipótesis** presenta primero H₁ y después H₀ como formulaciones opuestas sobre las variables del objetivo principal y la población. Un desglose solicitado permanece subordinado al par único y no constituye hipótesis adicionales.
-
-La **Estructura gramatical** diferencia el fundamento sustentado en evidencia de la deducción coherente con H₁, sin presentar como demostrado aquello que se contrastará.
+La **Estructura gramatical** presenta en dos párrafos separados, sin subtítulos internos, el fundamento teórico con apoyo empírico cuando corresponda y la deducción coherente con H₁. Usar «Dado que…» y «Es probable que…», respectivamente. Si el fundamento incluye citas, añadir al final **Referencias bibliográficas** con las entradas completas correspondientes.
 
 ### Producto final
 
-El producto final es **Planteamiento de hipótesis**, en Markdown, únicamente con el **Sistema lógico de hipótesis** y la **Estructura gramatical** acordados, sin formulación estadística prevista ni apoyos de revisión. Aplicar las reglas de la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md), de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) y de la [integración de documentos](od-03-integracion-de-documentos.md) para revisión, producción e integración, conservando la versión autorizada y sus cambios manuales.
+El producto final es **Planteamiento de hipótesis**, en Markdown, con el **Sistema lógico de hipótesis** y la **Estructura gramatical** acordados. Añadir **Referencias bibliográficas** cuando el fundamento contenga citas. Excluir los apoyos de revisión. Aplicar las reglas de la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md), de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) y de la [integración de documentos](od-03-integracion-de-documentos.md) para revisión, producción e integración, conservando la versión autorizada y sus cambios manuales.
 
 Cuando no corresponda formular hipótesis, presentar únicamente la **justificación metodológica de su ausencia**.

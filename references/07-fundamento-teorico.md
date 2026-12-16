@@ -23,7 +23,7 @@ El fundamento teórico constituye la base conceptual que explica e interpreta el
 
 ### Preparación del sustento
 
-1. **Verificar las fuentes y recuperar el contexto.** Inventaría toda la colección conforme a las reglas de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md), incluidas sus subcarpetas. Identifica el corpus bibliográfico seleccionado y conserva todas sus fuentes como insumos obligatorios. 
+1. **Verificar las fuentes y recuperar el contexto.** Identifica el corpus bibliográfico seleccionado y considera todas sus fuentes como insumos obligatorios. Aplica [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md) al inventario completo de la colección.
 
 2. **Delimitar los conceptos por explicar.** Identifica los conceptos, variables o constructos pertinentes según la línea, el propósito, el nivel y la población. Distingue lo definido de lo pendiente y el fundamento conceptual de los antecedentes, sin exigir decisiones metodológicas posteriores para comenzar.
 
@@ -57,7 +57,7 @@ El fundamento teórico constituye la base conceptual que explica e interpreta el
 
 ### Producto provisional
 
-El **Fundamento teórico**, presentado para revisión manual según las reglas de la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md), contiene los siguientes desarrollos. **Desarrollo teórico:** Exposición articulada de teorías, modelos y enfoques pertinentes, con su contribución, alcance y limitaciones. Incluye la postura epistemológica solo cuando esté establecida y resulte pertinente.
+El **Fundamento teórico** para revisión manual incluye el **Desarrollo teórico**. Articula teorías, modelos y enfoques pertinentes, con su contribución, alcance y limitaciones. Incluye la postura epistemológica solo cuando esté establecida y resulte pertinente.
 
 **Desarrollo conceptual:** Definiciones, clasificaciones y dimensiones necesarias. Distingue términos próximos y delimita su significado en el estudio, sin convertirse en glosario ni anticipar la operacionalización.
 
@@ -67,4 +67,4 @@ El **Fundamento teórico**, presentado para revisión manual según las reglas d
 
 ### Producto final
 
-El producto final es **Fundamento teórico**. Conserva el texto ajustado y aprobado conforme a la [revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md) y la [presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
+El producto final es **Fundamento teórico**. Conserva el texto local ajustado y aprobado, con el sustento y los límites documentados. Para la entrega y la incorporación posterior, aplica las operaciones del paso 9.

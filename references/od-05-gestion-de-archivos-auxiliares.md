@@ -33,13 +33,13 @@ Guardar en `Temporales`, dentro de la raíz autorizada, todo archivo generado qu
 
 Conservar también en `Temporales` los respaldos operativos, versiones de prueba e informes auxiliares necesarios para ejecutar, recuperar o verificar la tarea. Aplicar la misma ubicación a los apoyos identificados en INSUMOS.
 
-Guardar en la raíz únicamente los productos solicitados. Preparar y verificar en `Temporales` cualquier actualización o reemplazo de un entregable antes de aplicarlo con autorización; conservar las excepciones y controles del flujo siguiente.
+Reservar la raíz para los productos solicitados. Antes de actualizar o reemplazar un entregable, aplicar el respaldo mínimo y preparar y verificar el cambio en `Temporales`. Aplicar al destino vigente solo la actualización autorizada. Conservar las excepciones y controles específicos.
 
 ### Respaldos mínimos necesarios
 
 Crear la menor cantidad de respaldos que permita recuperar los cambios autorizados. Antes de generar una copia, comprobar si existe un respaldo íntegro de la misma versión y reutilizarlo. No crear copias idénticas por cada ajuste ni respaldar archivos que no se modificarán.
 
-Conservar una copia previa al conjunto de cambios de la tarea y añadir otra solo si una versión aprobada distinta o un riesgo concreto requiere recuperación independiente. Evitar carpetas nuevas para cada ajuste cuando pueda reutilizarse la carpeta de trabajo. Esta regla no autoriza borrar respaldos existentes.
+Conservar la versión anterior al conjunto de cambios autorizados. Añadir otra copia solo si una versión aprobada distinta o un riesgo concreto exigen recuperación independiente. Reutilizar la carpeta de trabajo. No borrar respaldos existentes.
 
 ### Clasificación y organización
 
@@ -48,7 +48,7 @@ Conservar una copia previa al conjunto de cambios de la tarea y añadir otra sol
 
 ### Evidencia auxiliar del análisis de resultados
 
-Conservar en Temporales la copia analítica, el registro de decisiones, las instrucciones, los parámetros y las salidas reproducibles del análisis. Mantener su vínculo con las fuentes originales y el capítulo aprobado; entregarlos únicamente a solicitud del investigador.
+Conservar en `Temporales` la copia analítica, las decisiones, las instrucciones, los parámetros, los cálculos intermedios y las salidas reproducibles. Vincular la evidencia con sus fuentes y el capítulo de resultados aprobado. Entregarla solo a solicitud del investigador.
 
 ### Aplicación específica de la evaluación integral
 
@@ -60,13 +60,11 @@ Conservar en `Temporales` la fuente Markdown del dictamen, copias de trabajo, re
 
 **Referencia 04.** Conserva en `Temporales` la categoría de pertinencia, su razón, la página o sección de respaldo y la extracción disponible, vinculadas con cada documento y revisión. Mantén los localizadores fuera de la matriz entregada; reutiliza lo comprobado en etapas posteriores y preserva las valoraciones anteriores, incluidos los puntajes históricos, sin recalcularlos.
 
-**Referencia 05.** Para análisis documental, conservar en Temporales el sustento de la clasificación y del aporte, con la línea de investigación, métodos, resultados, conclusiones y localizadores de evidencia. Preservar los puntajes históricos sin recalcularlos; no sustituir la extracción empírica o conceptual por valoraciones.
+**Referencia 05.** Conservar en `Temporales` la extracción detallada, resultados, análisis, justificaciones, provisionalidad y límites vinculados con las fuentes y la matriz vigente. Registrar decisión, opción, fuente y aporte de cada antecedente, con la línea de investigación, métodos, resultados, conclusiones y localizadores que sustentan su clasificación y aporte. Preservar los puntajes históricos sin recalcularlos.
 
-**Referencia 05.** Resguarda la extracción detallada, resultados, análisis, justificaciones, provisionalidad y límites, vinculados con las fuentes y la matriz vigente. Documenta decisión, opción, fuente y aporte por antecedente; conserva ese respaldo en `Temporales`.
+**Referencia 15.** Mantener los originales en modo de solo lectura. No moverlos, renombrarlos, sobrescribirlos, modificar sus metadatos ni entregarlos como producto. Transcribir, unir, corregir y transformar únicamente copias de trabajo en `Temporales`. Vincular los registros de cambios y respaldos con cada fuente.
 
-**Referencia 15.** En creación de matrices, efectuar transcripción, unión, corrección y transformación únicamente en copias de trabajo en Temporales. Los originales son de solo lectura y no se entregan como producto. Conservar registros de cambios y respaldos vinculados con cada fuente.
-
-**Referencia 16.** En la copia de trabajo de [Integración del documento](16-integracion-del-documento.md), conservar todo contenido cuya ubicación no se haya resuelto, según el destino acordado. El traslado íntegro, la adaptación de encabezados, la renumeración y los enlaces se ejecutan mediante OD-03, sin alterar las fuentes ni completar contenido sustantivo ausente.
+**Referencia 16.** Conservar en la copia de trabajo el contenido sin ubicación resuelta y su procedencia, vinculado al destino acordado en [Integración del documento](16-integracion-del-documento.md). Aplicar OD-03 al traslado autorizado y a los ajustes de jerarquía, numeración y enlaces.
 
 ## PRODUCTO
 

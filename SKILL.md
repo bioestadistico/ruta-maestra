@@ -60,9 +60,9 @@ Una referencia es una instrucción metodológica que se activa cuando resulta pe
 |  03 | [Búsqueda y recuperación de literatura](references/03-busqueda-de-la-literatura.md)                   | Búsqueda y recuperación de literatura científica       |
 |  04 | [Evaluación y selección de bibliografía](references/04-seleccion-de-la-bibliografia.md)               | Evaluación y selección de documentos                   |
 |  05 | [Selección de antecedentes investigativos](references/05-seleccion-de-antecedentes-investigativos.md) | Análisis de la información documental                  |
-|  06 | [Redacción de antecedentes investigativos](references/06-redaccion-de-antecedentes-investigativos.md) | Redacción de antecedentes investigativos               |
-|  07 | [Fundamento teórico](references/07-fundamento-teorico.md)                                             | Redacción del fundamento o marco teórico                |
-|  08 | [Cuadro de operacionalización de las variables](references/08-cuadro-de-variables.md)                 | Cuadro u operacionalización de variables               |
+|  06 | [Redacción de antecedentes ](references/06-redaccion-de-antecedentes-investigativos.md)               | Redacción de antecedentes investigativos               |
+|  07 | [Fundamento teórico](references/07-fundamento-teorico.md)                                             | Redacción del fundamento o marco teórico               |
+|  08 | [Cuadro de variables](references/08-cuadro-de-variables.md)                                           | Cuadro de operacionalización de variables              |
 |  09 | [Objetivos del estudio](references/09-objetivos-del-estudio.md)                                       | Formulación de objetivos del estudio                   |
 |  10 | [Hipótesis del estudio](references/10-hipotesis-del-estudio.md)                                       | Hipótesis o evaluación de su necesidad                 |
 |  11 | [Población y muestra](references/11-poblacion-y-muestra.md)                                           | Población, muestra o muestreo                          |

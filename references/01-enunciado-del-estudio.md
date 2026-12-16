@@ -45,7 +45,7 @@ El enunciado del estudio es una oración que expresa la idea central y articula 
 
 7. **Propón y fundamenta el nivel investigativo.** Establece su correspondencia con el propósito desde la intención completa del estudio, considerando su contexto y el diseño disponible. No lo asignes por una palabra aislada: la comparación, por ejemplo, puede corresponder a distintos niveles según aquello que se pretende comparar.
 
-8. **Presenta la ficha para revisión.** Reúne la formulación, sus componentes, la clasificación del paso 2, el nivel fundamentado y la evaluación según PRODUCTO. Aplica [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md), incluida la confirmación del nivel por el investigador; este queda fuera del producto final.
+8. **Presenta la ficha para revisión.** Reúne la formulación, sus componentes, la clasificación del paso 2, el nivel fundamentado y la evaluación según PRODUCTO. Solicita la confirmación del nivel según [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md).
 
 ### Continuidad después de la aprobación
 
@@ -65,6 +65,6 @@ La ficha provisional incluye además **Componentes del enunciado**, distinguiend
 
 ### Producto final
 
-El **Enunciado del estudio** contiene el título y, debajo, únicamente la oración aprobada, conservada exactamente, sin subtítulos, análisis, observaciones, notas, índice ni estados. Su guardado directo después de la aprobación expresa se rige por [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
+El **Enunciado del estudio** contiene el título y, debajo, únicamente la oración aprobada, conservada exactamente, sin subtítulos, análisis, observaciones, notas, índice ni estados. Tras su aprobación, aplica [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md).
 
 El enunciado aprobado orienta [Planteamiento del estudio](02-planteamiento-del-estudio.md) y las referencias posteriores. El nivel confirmado se conserva fuera del producto final y, junto con los acuerdos del estudio, orienta las decisiones metodológicas posteriores conforme a la continuidad del paso 9.

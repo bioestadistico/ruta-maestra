@@ -9,49 +9,59 @@ El análisis de la información examina los métodos y resultados de los estudio
 
 ## INSUMOS
 
-**Contexto aprobado.** Recupera el enunciado, el planteamiento disponible y las decisiones vigentes sobre línea, propósito, nivel investigativo, población y variables. Son el punto de comparación de los antecedentes; conserva sus términos y el alcance decidido por el investigador.
+**Contexto aprobado.** Recuperar el enunciado, el planteamiento disponible y las decisiones vigentes sobre línea de investigación, propósito, nivel investigativo, población y variables. Conservar los términos y el alcance definidos por el investigador para contrastar cada antecedente con el estudio en curso.
 
-**Corpus aprobado.** Documentos seleccionados en [Evaluación y selección de bibliografía](04-seleccion-de-la-bibliografia.md), con autoría, año, título, numeración, versiones, función y acceso local. Recupera sus textos completos disponibles y los registros que los vinculan con la selección confirmada.
+**Corpus aprobado.** Reunir los documentos seleccionados en [Evaluación y selección de bibliografía](04-seleccion-de-la-bibliografia.md), sus textos completos disponibles y los registros de selección. Identificar cada fuente por su numeración original, autoría, año, título, versión y acceso local.
 
-**Extracción disponible.** Matriz, evidencias y datos ya comprobados sobre los métodos, resultados, conclusiones y límites de las fuentes, con sus localizadores disponibles. Identifica qué información cuenta con respaldo y qué falta revisar para el análisis, sin presuponer datos ausentes.
+**Matriz de selección bibliográfica.** Recuperar la función de la fuente, la pertinencia, el aporte inicial y la decisión registrada para cada documento. Distinguir la aceptación de una fuente para el corpus de su uso como antecedente. La pertinencia inicial no determina el tipo de antecedente ni su utilidad para la redacción.
 
-**Decisiones y correcciones previas.** Conserva ajustes manuales y acuerdos sobre uso de fuentes, instrumentos y características del diseño ya definidos. No exijas elegir instrumentos ni resolver características de diseño aún pendientes para iniciar el análisis; esas decisiones corresponden al investigador y la etapa pertinente.
+**Extracción disponible.** Recuperar la evidencia ya comprobada sobre propósito, métodos, resultados, conclusiones y limitaciones de cada fuente. Conservar los localizadores que permiten cotejar los datos con el original y distinguir la información respaldada de la que falta revisar.
+
+**Decisiones y correcciones previas.** Conservar los ajustes manuales y los acuerdos sobre el uso de las fuentes, los instrumentos y el diseño del estudio. Las decisiones pendientes sobre instrumentos o diseño corresponden al investigador en la etapa pertinente y no impiden iniciar el análisis documental.
 
 ## PROCESAMIENTO
 
-Limítate a extraer y organizar información factual y justificar la pertinencia de los antecedentes. No emitas juicios de calidad ni de coherencia metodológica, salvo solicitud expresa del investigador.
+### Contraste de las fuentes
 
-1. **Recupera y contrasta.** Comprueba el corpus, la extracción disponible y las decisiones vigentes. No repitas la extracción comprobada ni la selección documental. Completa únicamente lo necesario y actualiza datos cuando cambie su fuente o el contexto aprobado, sin modificar acuerdos por la ubicación de los archivos.
+1. **Comprobar el corpus.** Cotejar cada documento con la matriz y la extracción disponible. Reutilizar lo verificado sin repetir la selección. Completar solo lo necesario y actualizar los datos afectados por cambios en la fuente o el contexto aprobado. La ubicación del archivo no modifica los acuerdos.
 
-2. **Examina y completa.** Prioriza la revisión de los antecedentes directos disponibles. Consulta los textos completos y verifica propósito, nivel, población, lugar, diseño, instrumentos, análisis y resultados. Conserva cifras, conclusiones y limitaciones en el respaldo; distingue lo declarado por la fuente de lo inferido, sin inventar datos ni convertir asociación en causalidad.
+2. **Examinar la evidencia.** Priorizar los antecedentes directos disponibles. Consultar los textos completos y verificar propósito, nivel, población, lugar, diseño, instrumentos, análisis y resultados. Conservar las cifras, conclusiones y limitaciones con sus localizadores. No atribuir causalidad a una asociación.
 
-   Comprueba el lugar real del estudio sin confundirlo con afiliaciones. Identifica las fuentes no empíricas y distingue información no informada de pendiente de comprobación, sin inventar clasificaciones, muestras ni hallazgos.
+   Distinguir lo declarado por los autores de las inferencias del análisis documental. Interpretar el nivel a partir del propósito y los métodos. Conservar la terminología original y fundamentar las equivalencias que se utilicen al comparar los estudios.
 
-   Conserva los nombres y versiones de instrumentos y describe el diseño observado en cada fuente. Registra opciones útiles para [Instrumentos de medición](12-instrumentos-de-medicion.md), sin solicitar su elección en esta etapa ni condicionar el análisis a nuevas aprobaciones del diseño del estudio.
+   Verificar dónde se realizó el estudio sin deducirlo de la afiliación de los autores. Usar «No informado» cuando la fuente revisada omita un dato y «Pendiente de comprobación» cuando aún falte verificarlo. No inventar muestras, clasificaciones ni hallazgos.
 
-3. **Clasifica y presenta.** Fundamenta el tipo y el aporte de cada antecedente con los datos comprobados. Directo: misma línea y nivel; De línea: misma línea y otro nivel. Interpreta el nivel por el propósito y los métodos; conserva los términos de la fuente y documenta las equivalencias inferidas.
+3. **Recuperar las decisiones técnicas.** Describir el diseño observado en cada fuente y conservar los nombres y versiones de los instrumentos. Registrar las opciones útiles para [Instrumentos de medición](12-instrumentos-de-medicion.md) sin solicitar su elección ni condicionar el análisis a nuevas aprobaciones del diseño.
 
-   Metodológico: línea afín y método comparable con aporte técnico; De campo: línea relacionada, nivel o diseño semejante y contexto secundario cuando escasea evidencia directa. Conserva estas categorías de la Ruta sin atribuir equivalencia entre sus funciones ni forzarlas en fuentes no empíricas; en estas, conserva su naturaleza y función teórica.
+### Clasificación y utilidad
 
-   Presenta la matriz directamente mediante [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). No calcules puntos, bonificaciones, porcentajes ni denominadores; conserva el orden aprobado o, si no existe, la numeración original, sin interpretar la posición como calidad.
+4. **Clasificar los antecedentes.** Contrastar la línea y el nivel de cada estudio previo con los del estudio en curso. El antecedente directo comparte ambos. El antecedente de línea comparte la línea, pero corresponde a otro nivel y permite reconocer qué se ha estudiado y qué queda por investigar.
 
-   Registra los usos confirmados y los pendientes mediante [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). No recalcules valoraciones históricas ni cambies decisiones anteriores automáticamente.
+   En los antecedentes directos, precisar qué métodos, resultados, poblaciones y contextos son comparables. Justificar la cercanía con los datos del estudio y explicar qué diferencias limitan la comparación. La semejanza entre títulos es insuficiente para establecerla.
 
-   Resguarda la línea y la fundamentación que sustentan la clasificación, la extracción detallada, el análisis, las conclusiones y sus localizadores mediante [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md).
+   Clasificar como metodológico el antecedente de una línea afín cuyo método comparable ofrece un aporte técnico. Identificar la decisión que puede orientar, como el diseño, el muestreo, la medición o el análisis, sin dar por aprobada su adopción.
+
+   Clasificar como antecedente de campo el estudio de una línea relacionada con nivel o diseño semejante que aporta contexto cuando escasea la evidencia directa. Mantener su función secundaria sin equipararlo a los antecedentes de la misma línea.
+
+5. **Justificar el aporte.** Relacionar cada clasificación con la evidencia localizada y explicar su utilidad para el estudio. En fuentes no empíricas, conservar su naturaleza y función teórica sin forzar una categoría. Reservar los juicios de calidad o coherencia metodológica para solicitudes expresas.
+
+6. **Presentar la matriz.** Aplicar [Presentación y entrega de productos](od-02-presentacion-y-entrega-de-productos.md). Respetar el orden aprobado o, en su defecto, la numeración original. La posición no indica calidad. Valorar la pertinencia cualitativamente, sin calcular puntos, bonificaciones, porcentajes ni denominadores.
+
+   Registrar los usos confirmados y pendientes mediante [Revisión y aprobación de productos](od-01-revision-y-aprobacion-de-productos.md). Conservar el sustento de la clasificación y las decisiones según [Gestión de archivos auxiliares](od-05-gestion-de-archivos-auxiliares.md), sin recalcular valoraciones históricas ni cambiar acuerdos automáticamente.
 
 ## PRODUCTO
 
-Presenta el enunciado vigente encima de la **Matriz de selección de antecedentes**, en español y con una fila por documento seleccionado. Usa las siete columnas siguientes, sin algoritmo ni desglose de puntuaciones; conserva identificación, enlaces y datos necesarios para la redacción posterior.
+Presentar el enunciado vigente encima de la **Matriz de selección de antecedentes**. Redactarla en español, con una fila por documento seleccionado y las siete columnas siguientes, sin algoritmo ni desglose de puntuaciones. Conservar la identificación, los enlaces y la información necesaria para la redacción posterior.
 
 | Documento | Tipo de antecedente | Propósito y nivel | Población y lugar | Diseño e instrumentos | Resultados principales | Aporte al estudio |
 | --- | --- | --- | --- | --- | --- | --- |
 
-**Documento.** Numeración original, autor y año enlazados al archivo, con título abreviado. **Tipo de antecedente.** Clasificación fundamentada por su aporte, sin puntaje. **Propósito y nivel.** Finalidad y nivel comprobados.
+**Documento.** Numeración original, autor y año enlazados al archivo, con título abreviado. **Tipo de antecedente.** Clasificación fundamentada según su función. **Propósito y nivel.** Finalidad del estudio y nivel investigativo comprobados.
 
-**Población y lugar.** Características, tamaño muestral y ubicación real del estudio. **Diseño e instrumentos.** Procedimientos y nombres o versiones verificables, sin bonificaciones. **Resultados principales.** Hallazgos pertinentes con cifras y límites necesarios para interpretarlos.
+**Población y lugar.** Características de la población, tamaño muestral y ubicación real del estudio. **Diseño e instrumentos.** Procedimientos, nombres y versiones verificables. **Resultados principales.** Hallazgos pertinentes con las cifras y los límites necesarios para interpretarlos.
 
-**Aporte al estudio.** Justificación breve de su utilidad, con diferencias y limitaciones relevantes. Para fuentes no empíricas, No aplica en campos improcedentes. Conserva los rótulos No informado y Pendiente de comprobación.
+**Aporte al estudio.** Justificación breve de su utilidad, con las diferencias y limitaciones relevantes. En las fuentes no empíricas, escribir «No aplica» en los campos improcedentes. Para los datos ausentes o por verificar, usar los rótulos del paso 2.
 
-Debajo de la matriz registra brevemente los usos aprobados, los pendientes y las recomendaciones todavía no confirmadas. La selección definitiva para redactar corresponde al investigador.
+Debajo de la matriz, distinguir los usos aprobados, los pendientes y las recomendaciones aún no confirmadas. La inclusión de una fuente en la matriz no autoriza su redacción como antecedente. La selección definitiva corresponde al investigador.
 
 La matriz y su respaldo alimentan [Redacción de antecedentes investigativos](06-redaccion-de-antecedentes-investigativos.md). Los instrumentos identificados quedan disponibles para Instrumentos de medición y [Cuadro de operacionalización de las variables](08-cuadro-de-variables.md), sin aprobar automáticamente su uso.
